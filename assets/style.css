@@ -416,6 +416,24 @@ body {
   font-size: 1.2rem;
 }
 
+.profile-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 1rem 0 2rem;
+}
+
+.profile-badges a,
+.profile-badges img {
+  display: block;
+}
+
+.profile-badges img {
+  width: auto;
+  height: 28px;
+}
+
 .cv-section {
   margin: 2rem 0;
 }

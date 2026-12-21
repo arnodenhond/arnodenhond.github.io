@@ -14,6 +14,18 @@ description: Curriculum vitae for Arno den Hond, an Android developer focused on
 <p>{{ paragraph | escape }}</p>
 {% endfor %}
 
+## Find me online
+
+<div class="profile-badges">
+  {% for link in site.data.links %}
+    {% if link.badge %}
+  <a href="{{ link.url | escape }}"{% if link.rel %} rel="{{ link.rel | escape }}"{% endif %}>
+    <img src="{{ link.badge | escape }}" alt="{{ link.title | escape }}" loading="lazy">
+  </a>
+    {% endif %}
+  {% endfor %}
+</div>
+
 ## Skills
 
 {% for group in site.data.cv.skills %}
@@ -100,7 +112,7 @@ description: Curriculum vitae for Arno den Hond, an Android developer focused on
 
 ## Contact
 
-<p>Email: <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a></p>
+
 <ul>
   {% for contact in site.data.cv.contact.links %}
   <li><a href="{{ contact.url | relative_url }}">{{ contact.title | escape }}</a></li>

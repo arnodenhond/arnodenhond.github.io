@@ -1,0 +1,148 @@
+{% assign structured_page_url = page.url | absolute_url %}
+{% assign structured_description = page.description | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "{{ '/' | absolute_url }}#person",
+      "name": {{ site.author | jsonify }},
+      "url": {{ '/about/' | absolute_url | jsonify }},
+      "email": {{ site.email | prepend: 'mailto:' | jsonify }},
+      "jobTitle": {{ site.data.cv.profile.headline | jsonify }},
+      "sameAs": [
+        {% for link in site.data.links %}
+        {{ link.url | jsonify }}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ],
+      "knowsAbout": [
+        {% assign all_skills = "" | split: "" %}
+        {% for group in site.data.cv.skills %}
+          {% assign all_skills = all_skills | concat: group.skills %}
+        {% endfor %}
+        {% for skill in all_skills %}
+        {{ skill | jsonify }}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ '/' | absolute_url }}#website",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | normalize_whitespace | jsonify }},
+      "inLanguage": "en",
+      "author": { "@id": "{{ '/' | absolute_url }}#person" },
+      "publisher": { "@id": "{{ '/' | absolute_url }}#person" }
+    }
+    {% if page.url == "/" %},
+    {
+      "@type": ["Blog", "WebPage"],
+      "@id": "{{ structured_page_url }}#blog",
+      "url": {{ structured_page_url | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ structured_description | jsonify }},
+      "inLanguage": "en",
+      "isPartOf": { "@id": "{{ '/' | absolute_url }}#website" },
+      "publisher": { "@id": "{{ '/' | absolute_url }}#person" },
+      "blogPost": [
+        {% for post in site.posts %}
+        { "@id": "{{ post.url | absolute_url }}#blogposting" }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    }
+    {% elsif page.collection == "posts" %},
+    {
+      "@type": "BlogPosting",
+      "@id": "{{ structured_page_url }}#blogposting",
+      "url": {{ structured_page_url | jsonify }},
+      "mainEntityOfPage": { "@id": {{ structured_page_url | jsonify }} },
+      "isPartOf": { "@id": "{{ '/' | absolute_url }}#blog" },
+      "headline": {{ page.title | jsonify }},
+      "description": {{ structured_description | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "dateModified": {{ page.last_modified_at | default: page.updated | default: page.date | date_to_xmlschema | jsonify }},
+      "author": { "@id": "{{ '/' | absolute_url }}#person" },
+      "publisher": { "@id": "{{ '/' | absolute_url }}#person" }{% if page.cover_image %},
+      "image": {{ page.cover_image | absolute_url | jsonify }}{% endif %}{% if page.tags %},
+      "keywords": {{ page.tags | join: ", " | jsonify }}{% endif %}
+    }
+    {% elsif page.url == "/portfolio.html" %},
+    {
+      "@type": "CollectionPage",
+      "@id": "{{ structured_page_url }}#portfolio",
+      "url": {{ structured_page_url | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ structured_description | jsonify }},
+      "inLanguage": "en",
+      "isPartOf": { "@id": "{{ '/' | absolute_url }}#website" },
+      "author": { "@id": "{{ '/' | absolute_url }}#person" },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {% assign sorted_projects = site.projects | sort: "portfolio_order" %}
+          {% for project in sorted_projects %}
+          {
+            "@type": "ListItem",
+            "position": {{ forloop.index }},
+            "url": {{ project.url | absolute_url | jsonify }},
+            "item": { "@id": "{{ project.url | absolute_url }}#application" }
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]
+      }
+    }
+    {% elsif page.collection == "projects" %},
+    {
+      "@type": "WebPage",
+      "@id": "{{ structured_page_url }}#webpage",
+      "url": {{ structured_page_url | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ structured_description | jsonify }},
+      "isPartOf": { "@id": "{{ '/' | absolute_url }}#website" },
+      "mainEntity": { "@id": "{{ structured_page_url }}#application" },
+      "hasPart": { "@id": "{{ structured_page_url }}#source" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "{{ structured_page_url }}#application",
+      "url": {{ structured_page_url | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ structured_description | jsonify }},
+      "applicationCategory": "MobileApplication",
+      "operatingSystem": {{ page.platforms | jsonify }},
+      "author": { "@id": "{{ '/' | absolute_url }}#person" },
+      "isPartOf": [
+        { "@id": "{{ '/' | absolute_url }}#website" },
+        { "@id": "{{ '/portfolio.html' | absolute_url }}#portfolio" }
+      ],
+      "subjectOf": { "@id": "{{ structured_page_url }}#source" }{% if page.cover_image %},
+      "image": {{ page.cover_image | absolute_url | jsonify }}{% endif %}{% if page.packagename %},
+      "identifier": {{ page.packagename | jsonify }}{% endif %}{% if page.technologies %},
+      "featureList": {{ page.technologies | jsonify }}{% endif %}
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "{{ structured_page_url }}#source",
+      "name": {{ page.title | append: " source code" | jsonify }},
+      "description": {{ structured_description | jsonify }},
+      "about": { "@id": "{{ structured_page_url }}#application" },
+      "author": { "@id": "{{ '/' | absolute_url }}#person" },
+      "isPartOf": { "@id": "{{ '/' | absolute_url }}#website" }{% if page.code_repository %},
+      "codeRepository": {{ page.code_repository | jsonify }}{% endif %}
+    }
+    {% elsif page.url == "/about/" %},
+    {
+      "@type": ["AboutPage", "ProfilePage"],
+      "@id": "{{ structured_page_url }}#profile",
+      "url": {{ structured_page_url | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ structured_description | jsonify }},
+      "isPartOf": { "@id": "{{ '/' | absolute_url }}#website" },
+      "mainEntity": { "@id": "{{ '/' | absolute_url }}#person" }
+    }
+    {% endif %}
+  ]
+}
+</script>
