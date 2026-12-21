@@ -1,9 +1,8 @@
 ---
 title: Network
 layout: default
+toc: true
 ---
-
-# Network
 
 [DARPA](http://en.wikipedia.org/wiki/Darpa) 2.0
 
@@ -20,13 +19,11 @@ Distributed Adaptive Routing Protocol by Arno
 
 [Fallacies](http://en.wikipedia.org/wiki/Fallacies_of_Distributed_Computing)
 
-{:toc}
-
 ![](networkflow.png)
 
-# Clients
+## Clients
 
-## PingPongProgram (J2SE)
+### PingPongProgram (J2SE)
 
 ![](pingpongprogram.jpg)
 ![](MultiPing1.jpg)
@@ -34,7 +31,7 @@ Distributed Adaptive Routing Protocol by Arno
 ![](MultiPing3.jpg)
 [pingpong.zip](pingpong.zip)
 
-## MultiChat (J2ME)
+### MultiChat (J2ME)
 
 A chat midlet for use over ArNet. Designed for group conversations.
 
@@ -45,15 +42,15 @@ A chat midlet for use over ArNet. Designed for group conversations.
 ![](multichat5.jpg)
 [MultiChat.jar](MultiChat.jar)
 
-# Servers
+## Servers
 
-## LocalAccess (J2SE)
+### LocalAccess (J2SE)
 ![](localaccessdiagram.jpg)
 ![](state1.jpg)
 ![](state2.jpg)
 [LocalAccess.zip](LocalAccess.zip)
 
-## ArNet (J2ME)
+### ArNet (J2ME)
 
 A mesh networking node. Connects to other nodes over TCP/IP and routes messages according to protocol.
 
@@ -64,20 +61,20 @@ A mesh networking node. Connects to other nodes over TCP/IP and routes messages 
 ![](arnet4.jpg)
 [ArNet.jar](ArNet.jar)
 
-# Simulators
+## Simulators
 
-## Router Playing Game (2001)
+### Router Playing Game (2001)
 
   ![](rpg.jpg)
 
 [rpg.zip](rpg.zip)
 
 
-## LoadSim (2003)
+### LoadSim (2003)
 
 [LoadSim.zip](LoadSim.zip)
 
-## NetSim (2005)
+### NetSim (2005)
 
 ![](netsimdiagram.jpg)
 

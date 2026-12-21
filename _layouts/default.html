@@ -1,35 +1,26 @@
 <!DOCTYPE html>
 <html class="dark" lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>{{ page.title }} · {{ site.title }}</title>
-  <link rel="stylesheet" href="{{ "/assets/style.css" | relative_url }}">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
+{% include head.html %}
 <body>
 
-  <nav class="navbar">
-    <a class="site-title" href="{{ "/" | relative_url }}">
-      {{ site.title }}
-    </a>
-
-    <div class="nav-links">
-    {% for item in site.data.navigation %}
-        <a href="{{ item.url }}">{{ item.title }}</a>
-    {% endfor %}
- 
-    {% if site.data.features.raspi %}
-     <a href="https://raspi.arnodenhond.com" target="_blank" rel="noopener">
-        Raspberry Pi
-     </a>
-    {% endif %}
- 
-    </div>
-  </nav>
+  {% include header.html %}
 
   <main class="content">
-    {{ content }}
+    {% if page.toc %}
+      <h1 class="page-title">{{ page.title }}</h1>
+      <nav class="table-of-contents" aria-label="Table of Contents">
+        <p class="toc-title">Table of Contents</p>
+        {{ content | toc_only }}
+      </nav>
+      {{ content | inject_anchors }}
+    {% else %}
+      {{ content }}
+    {% endif %}
   </main>
+
+  <footer class="site-footer">
+    {% include footer.html %}
+  </footer>
 
 </body>
 </html>

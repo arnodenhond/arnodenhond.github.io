@@ -1,13 +1,10 @@
 ---
 title: Android
 layout: default
+toc: true
 ---
 
-# Android
-
-{:toc}
-
-# GraphView (2010)
+## GraphView (2010)
 
 GraphView is a custom View which easily creates Graphs.Just supply an array of values and they will be displayed in the graph.
 The graph automatically scales the values between the highest and the lowest in the supplied set.
@@ -21,12 +18,12 @@ The first and last label on the X axis are intentionally not centered in order t
 
 ---
 
-# Event Schedule Map (2009)
+## Event Schedule Map (2009)
 
 Informational application for visitors of conferences. Browse list of events and request notifications, view a map of the area, browse various additional information
 
-## Hacking at Random 
-[http://www.har2009.org/](har2009.org)
+### Hacking at Random
+[Hacking at Random](https://www.har2009.org/)
 
 ![](harbanner.png)
 
@@ -45,7 +42,7 @@ Clicking on an event brings up the event details screen.
 This screen can also be accessed through the now and next lists in the main screen.
 The button at the bottom allows the user to add or remove this event to his/her personalized schedule.
 
-![](hardetails.png)
+![](hareventdetails.png)
 
 All marked events can be reviewed in the notifications screen.
 The application does not automatically check for time conflicts.
@@ -76,13 +73,13 @@ Clicking on an entry starts the dialer application.
 [HAR2009.apk](HAR2009.apk)
 
 
-## MRMCD0x8
+### MRMCD0x8
 For the MetaRheinMain ChaosDays 0x8 conference an app similar to the app for HAR2009 has been created.
 The conference took place from 4 to 6 september 2009 at TU Darmstadt in Germany.
-[mrmcd0x8.metarheinmain.de](mrmcd0x8.metarheinmain.de)
+[mrmcd0x8.metarheinmain.de](https://mrmcd0x8.metarheinmain.de)
 
-## J-Fall
-[https://nljug.org/](Nederlandse Java User Group)
+### J-Fall
+[Nederlandse Java User Group](https://nljug.org/)
 
 ![](mainland.png)
 
@@ -101,7 +98,7 @@ Select your preferred session for each timeslot. Clicking on a session allows yo
 
 ---
 
-# Quick Search Box Tools (2010)
+## Quick Search Box Tools (2010)
 
 5 tools (Calendar, Twitter, Calculator, URL, Currency) which transform QSB into Quick Command Box to allow quick and easy input of data without opening any apps.
 
@@ -114,7 +111,7 @@ The intended benefit is that a user no longer needs to navigate through an app t
 ![](CommandLineBox.png)
 ![](searchsetting.png)
 
-## Calculator
+### Calculator
 Use the Quick Search Box (QSB) for a quick math calculation.
 Calculation result is shown in the suggestions list below the searchbox.
 Opening the calculator app is not required.
@@ -123,7 +120,7 @@ Requires Android 1.6 (Donut)
 
 ![](searchcalc.png)
 
-## Currency Converter
+### Currency Converter
 Use the Quick Search Box (QSB) to easily convert currency.
 Define a default input currency and several output currencies.
 Justtype the amount and see the converted amounts in the suggestions list.Also allows easy non-default conversions such as "10 usd to eur"
@@ -131,7 +128,7 @@ Supports 64 currencies. Uses live data from Google Finance
 
 ![](searchCurrency2.png)
 
-## Calendar Input
+### Calendar Input
 Use the Quick Search Box (QSB) to add a new event in the calendar.
 Describe a new event by typing something like "Sat 9pm to 23.30 party time at my place" to create a new event on the next saturday from 9 to 11:30 pm with the subject set to "party time" and the location set to "my place".
 Search Calendar will show one suggestion for each calendar below the search box. Selecting a suggestion will save it to the appropriate calendar.
@@ -139,7 +136,7 @@ It takes a little practice to get used to the input format.
 
 ![](calfull.png)
 
-## Tweet Post
+### Tweet Post
 Use the Quick Search Box (QSB) to send a twitter message.
 Select the Send Tweet option from the suggestions list below the searchbox.
 Opening the twitter app is not required.
@@ -147,7 +144,7 @@ Search Tweet requires Twidroid and Android 1.6 (Donut)
 
 ![](searchtweet1.png)
 
-## URL Shortcut
+### URL Shortcut
 Use Quick Search Box (QSB) to execute a URL with an inserted parameter.
 Create your own shortcuts, define their urls and where to insert the query from QSB.
 Select the suggestion result to launch the url.
@@ -158,7 +155,7 @@ For advanced users only!
 
 ---
 
-# Teletext (2010)
+## Teletext (2010)
 
 Review: [https://www.bright.nl/nieuws/1111593/de-20-beste-android-apps.html](https://www.bright.nl/nieuws/1111593/de-20-beste-android-apps.html)
 
@@ -172,20 +169,20 @@ Navigate between pages using touchscreen gestures.
 
 ---
 
-# ReBro (2012)
+## ReBro (2012)
 
 UDP multicast broadcast bridge using [Samsung Cord Library](https://news.samsung.com/global/samsung-developers-conference-2013-introducing-samsung-chord-and-group-play)
 
 [ReBro.zip](ReBro.zip)
 
-## SymChat
+### SymChat
 Fully permissionless symmetric chat app
 
 [SymChat.zip](SymChat.zip)
 
 ---
 
-# I’m Watch Sync Emulator (2013)
+## I’m Watch Sync Emulator (2013)
 
 When developing apps for [I'm_Watch](https://en.wikipedia.org/wiki/I'm_Watch) configuration can be done through the I'm Cloud web interface.
 The app receives the configuration data (formatted as JSON) through a broadcast when the system completes the periodic synchronization with I'm Cloud.
@@ -197,13 +194,13 @@ The app allows input of the JSON as used by I'm Cloud, then it shows an input fi
 
 ---
 
-# Notificonsole
+## Notificonsole
 
 Execute commands on the command prompt from your notification panel.
 
 ---
 
-# SendText 
+## SendText
 
 Send Text sends text to any app that can send text. Type first, select an app later!
 SendText allows you to send text to any app on your phone or tablet (that can send text) directly from a notification launched by a Quick Settings tile.
@@ -219,7 +216,7 @@ later added as a system feature
 
 ---
 
-# LiveFolder Shortcut
+## LiveFolder Shortcut
 
 For some reason LiveFolders have been removed from the default launcher app since Honeycomb but LiveFolder Shortcut brings them back! 
 Create a Shortcut (for some reason called Widget since Honeycomb) and select LiveFolder Shortcuts to list the available Live Folders installed on your system.
@@ -233,7 +230,7 @@ Select an item from the list to start the LiveFolder's intent.
 
 ---
 
-# Bright
+## Bright
 
 An app to read the articles of the magazine [Bright](http://www.bright.nl/bright-app)
 Also plays videos in the media player or youtube, downlaods applications from the market, allows posting responses and article url forwarding through twitter or email.
@@ -243,19 +240,19 @@ Also plays videos in the media player or youtube, downlaods applications from th
 
 ---
 
-# GamesPlaza
+## GamesPlaza
 
 Website "launcher" app for gamesplaza.mobi shows website in an Android app.
 Launches Android Market for app downloads.
 Launches Browser for ring tone and wallpaper downloads.
 Options menu shows several shortcuts to different parts of the website.
-Developed for [The Saints](the-saints.nl)
+Developed for [The Saints](https://the-saints.nl/)
 
 ![](gamesplaza.png)
 
 ---
 
-# ShipItSmarter
+## ShipItSmarter
 
 Reads one or more bar codes. (Requires barcode scanner app)
 Optionally uses camera app to take a picture.
@@ -264,13 +261,13 @@ Inserts the scanned barcode(s) and latitude/longitude and IMEI of the device int
 If a picture was taken, is it sent as the body of the request.
 A result page is shown when the call completes.
 
-Contact [http://ShipitSmarter.com](ShipitSmarter.com) for availability.
+Contact [ShipItSmarter](https://shipitsmarter.com) for availability.
 
 ![](sisscreenshot.png)
 
 ---
 
-# HelloArnoid
+## HelloArnoid
 
 My very first application! Compiled on January 29, 2009. Does nothing but display the text "hello arnoid" on the screen. 
 

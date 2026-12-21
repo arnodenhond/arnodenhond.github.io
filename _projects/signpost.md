@@ -5,6 +5,9 @@ platforms: Phone/Tablet, Wear OS, Android Auto
 technologies: Location, Maps, Compass, Color Picker
 packagename: nl.arnorob.pointlite
 cover_image: "https://play-lh.googleusercontent.com/Nkagnkzzj19N21XjgkB_ez2PW_37XMwfTLjYwbLkKMzJJ2Q5ZR4hyZ8EhLpwm_s5uEg"
+first_release: "2009-09-17"
+latest_release: "2023-01-20"
+portfolio_order: 4
 ---
 
 # Automotive

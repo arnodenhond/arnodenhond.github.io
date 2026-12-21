@@ -5,31 +5,41 @@ author: Arno den Hond
 url: https://arnodenhond.com
 baseurl: ""   # empty if using root domain
 
-theme: minima
-
 markdown: kramdown
 
 kramdown:
   input: GFM
-  toc_levels: 1..6
   auto_ids: true
 
-tagline: Notes from the internet
 email: arnodenhond@gmail.com
-
-#permalink: /:year/:month/:day/:title/
-google_analytics: G-33MVSFYCMP
 
 plugins:
   - jekyll-feed
-  - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-toc
+
+toc:
+  min_level: 2
+  max_level: 6
 
 collections:
   projects:
     output: true
     permalink: /:name/
 
-exclude:
-  - README.md
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: default

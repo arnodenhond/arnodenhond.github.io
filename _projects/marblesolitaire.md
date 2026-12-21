@@ -3,13 +3,16 @@ title: "Marble Solitaire"
 description: Classic peg solitaire puzzle game
 platforms: Phone/Tablet, Wear OS, Android TV
 technologies: Compose Material 3, App Modularization
-packagename: arnodenhond.marblesoltairelite
+packagename: arnodenhond.marblesolitairelite
 cover_image: "https://play-lh.googleusercontent.com/rxRxIv1pD8Ex31X7OOY6c7BYeASYyN91_gN4GhPGU5Y3PcdIB-qSkHTa9K8kNiWY5fI"
+first_release: "2009-04-28"
+latest_release: "2025-09-23"
+portfolio_order: 3
 ---
 
 # Classic peg solitaire puzzle game
 
-![](https://gitlab.com/arnodenhond/marblesolitaire/-/raw/master/play-assets/listings/en-US/graphics/icon/marblesolitairebigicon.png align="center")
+![Marble Solitaire app icon](https://gitlab.com/arnodenhond/marblesolitaire/-/raw/master/play-assets/listings/en-US/graphics/icon/marblesolitairebigicon.png){: .project-image}
 
 Train your brain with Marble Solitaire, the classic peg solitaire puzzle game now on mobile! Also known as Peg Solitaire or Solo Noble, this timeless board game challenges you to clear all the marbles by jumping one over another until only one remains.
 
@@ -28,12 +31,11 @@ Can you leave just one marble on the board? Put your logic and problem-solving s
 
 # Preview
 
-![](https://gitlab.com/arnodenhond/marblesolitaire/-/raw/master/play-assets/listings/en-US/graphics/phone-screenshots/Marble%20Solitaire_phone.png align="center")
+![Marble Solitaire phone screenshot](https://gitlab.com/arnodenhond/marblesolitaire/-/raw/master/play-assets/listings/en-US/graphics/phone-screenshots/Marble%20Solitaire_phone.png){: .project-image}
 
-![](https://gitlab.com/arnodenhond/marblesolitaire/-/raw/master/play-assets/listings/en-US/graphics/tv-screenshots/Marble%20Solitaire_television.png
- align="center")
+![Marble Solitaire TV screenshot](https://gitlab.com/arnodenhond/marblesolitaire/-/raw/master/play-assets/listings/en-US/graphics/tv-screenshots/Marble%20Solitaire_television.png){: .project-image}
 
-![](https://gitlab.com/arnodenhond/marblesolitaire/-/raw/master/play-assets/listings/en-US/graphics/wear-screenshots/Marble%20Solitaire_wear.png align="center")
+![Marble Solitaire Wear OS screenshot](https://gitlab.com/arnodenhond/marblesolitaire/-/raw/master/play-assets/listings/en-US/graphics/wear-screenshots/Marble%20Solitaire_wear.png){: .project-image}
 
 ---
 
@@ -79,9 +81,9 @@ None!
 
 # App Stores
 
-[![](https://cdn.hashnode.com/res/hashnode/image/upload/v1757311109260/43de1621-e22b-45a5-b9bf-b8a9eaa86e85.png align="center")](https://play.google.com/store/apps/details?id=arnodenhond.marblesolitairelite)
+[![Google Play](https://cdn.hashnode.com/res/hashnode/image/upload/v1757311109260/43de1621-e22b-45a5-b9bf-b8a9eaa86e85.png)](https://play.google.com/store/apps/details?id=arnodenhond.marblesolitairelite)
 
-[![](https://cdn.hashnode.com/res/hashnode/image/upload/v1757503810394/aef9f675-27ba-4a3f-8a31-3a90c373ee79.png align="center")](https://marble-solitaire-arno-den-hond.en.aptoide.com/)
+[![Aptoide](https://cdn.hashnode.com/res/hashnode/image/upload/v1757503810394/aef9f675-27ba-4a3f-8a31-3a90c373ee79.png)](https://marble-solitaire-arno-den-hond.en.aptoide.com/)
 
 ---
 

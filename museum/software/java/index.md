@@ -1,11 +1,8 @@
 ---
 title: Java
 layout: default
+toc: true
 ---
-
-# Java
-
-{:toc}
 
 ## CSRtool user documentation (2005)
   

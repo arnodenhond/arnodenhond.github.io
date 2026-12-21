@@ -5,6 +5,9 @@ platforms: Phone/Tablet, Wear OS, Android TV
 technologies: Location, Graphics, Notifications, Themes
 packagename: arnodenhond.astroclocklite
 cover_image: "https://play-lh.googleusercontent.com/Lb7u_rZ8ffofKghOUG7XUfUeEVpCfcd_oTChq4kbIyV3pGQmOJjFZ1YzalGLpH0jQtk"
+first_release: "2009-04-14"
+latest_release: "2025-10-04"
+portfolio_order: 1
 ---
 
 # Astronomical Clock
@@ -85,9 +88,9 @@ Location - needed to show the position of the sun.
 
 # App Stores
 
-[![](https://cdn.hashnode.com/res/hashnode/image/upload/v1757311109260/43de1621-e22b-45a5-b9bf-b8a9eaa86e85.png align="center")](https://play.google.com/store/apps/details?id=arnodenhond.astroclocklite)
+[![Google Play](https://cdn.hashnode.com/res/hashnode/image/upload/v1757311109260/43de1621-e22b-45a5-b9bf-b8a9eaa86e85.png)](https://play.google.com/store/apps/details?id=arnodenhond.astroclocklite)
 
-[![](https://cdn.hashnode.com/res/hashnode/image/upload/v1757503810394/aef9f675-27ba-4a3f-8a31-3a90c373ee79.png align="center")](https://astroclock.en.aptoide.com/)
+[![Aptoide](https://cdn.hashnode.com/res/hashnode/image/upload/v1757503810394/aef9f675-27ba-4a3f-8a31-3a90c373ee79.png)](https://astroclock.en.aptoide.com/)
 
 
 ---

@@ -1,6 +1,11 @@
+---
+title: Turbo Pascal
+layout: default
+---
+
 # Turbo Pascal
 
-# Local Access (~1997)
+## Local Access (~1997)
 
 My Bulletin Board System software.
 
@@ -8,7 +13,7 @@ The most popular at the time was [RemoteAccess](https://en.wikipedia.org/wiki/Re
 
 The code for communicating with the modem connected to the COM port was written in Assembler
 
-# ANSImation Editor (~1996)
+## ANSImation Editor (~1996)
 
 An improved version of [TheDraw](https://en.wikipedia.org/wiki/TheDraw) for making animating [ANSI](https://en.wikipedia.org/wiki/ANSI_art) art
 
@@ -26,12 +31,12 @@ There were numerous advanced features. I don’t remember exactly how it all wor
 
 DOS Executable: [zodam.zip](zodam.zip)
 
-# BBS GuestBook (~1996)
+## BBS GuestBook (~1996)
 
 A guest book for visitors of my Remote Access BBS
 
 ---
 
-# Basic (pre 1995)
+## Basic (pre 1995)
 
 There were also innumerable small programs written in GW-Basic and Quick Basic but these have all been lost in the Great Hard Disk Crash of 2001.

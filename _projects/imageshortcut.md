@@ -5,11 +5,14 @@ platforms: Phone/Tablet
 technologies: Pinned Shortcuts, Photo Picker
 packagename: arnodenhond.imageshortcut
 cover_image: "https://play-lh.googleusercontent.com/hno5CwbfU-h_DAKA6sJCGt4Z8U7Zvrf01CVgrabGhtk_EioMqI493bu_pzMCHN7Rnms"
+first_release: "2011-05-31"
+latest_release: "2025-09-07"
+portfolio_order: 2
 ---
 
 # Pin any photo to your home screen for instant one-tap access.
 
-![](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/icon/imageshortcutbigicon.png align="center")
+![Image Shortcut app icon](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/icon/imageshortcutbigicon.png){: .project-image}
 
 Stop hunting through your gallery. This app lets you create home screen shortcuts to the exact images you use the most, so you can open them instantly with a single tap.
 
@@ -40,13 +43,13 @@ How it works
 
 # Preview
 
-![](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/phone-screenshots/image1.png align="center")
+![Image Shortcut screenshot](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/phone-screenshots/image1.png){: .project-image}
 
-![](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/phone-screenshots/image2.png align="center")
+![Image Shortcut screenshot](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/phone-screenshots/image2.png){: .project-image}
 
-![](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/phone-screenshots/image3.png align="center")
+![Image Shortcut screenshot](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/phone-screenshots/image3.png){: .project-image}
 
-![](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/phone-screenshots/image4.png align="center")
+![Image Shortcut screenshot](https://raw.githubusercontent.com/arnodenhond/ImageShortcut/refs/heads/main/app/src/main/play/listings/en-US/graphics/phone-screenshots/image4.png){: .project-image}
 
 ---
 
@@ -76,7 +79,7 @@ Google Play user:
 
 > No, only spending money. To contribute to reducing my losses please consider [sponsoring](https://github.com/sponsors/arnodenhond)
 
-[![](https://img.shields.io/github/sponsors/arnodenhond align="center")](https://github.com/sponsors/arnodenhond/)
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/arnodenhond)](https://github.com/sponsors/arnodenhond/)
 
 ---
 
@@ -94,9 +97,9 @@ Receive boot completed - Remove unused images that no longer have shortcuts
 
 # App Stores
 
-[![](https://cdn.hashnode.com/res/hashnode/image/upload/v1757311109260/43de1621-e22b-45a5-b9bf-b8a9eaa86e85.png align="center")](https://play.google.com/store/apps/details?id=arnodenhond.imageshortcut)
+[![Google Play](https://cdn.hashnode.com/res/hashnode/image/upload/v1757311109260/43de1621-e22b-45a5-b9bf-b8a9eaa86e85.png)](https://play.google.com/store/apps/details?id=arnodenhond.imageshortcut)
 
-[![](https://cdn.hashnode.com/res/hashnode/image/upload/v1757503810394/aef9f675-27ba-4a3f-8a31-3a90c373ee79.png align="center")](https://image-and-video-shortcut.en.aptoide.com/)
+[![Aptoide](https://cdn.hashnode.com/res/hashnode/image/upload/v1757503810394/aef9f675-27ba-4a3f-8a31-3a90c373ee79.png)](https://image-and-video-shortcut.en.aptoide.com/)
 
 ---
 

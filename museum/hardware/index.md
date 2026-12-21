@@ -1,15 +1,19 @@
-# Hardware
+---
+layout: default
+title: Hardware
+toc: true
+---
 
+## Framework Laptop 16
 
-## System76 Serval WS
-
-[System 76](http://www.system76.com)
+[Framework Laptop 16](https://frame.work/laptop16)
 
 ```plaintext
-CPU: 5.8 GHz i9-14900HX
-RAM: 96 GB DDR5 5600 MHz
-Screen: 17.3" Matte 2K QHD
-Storage: 4 TB
+CPU: AMD Ryzen AI 9 HX 370
+GPU: NVIDIA GeForce RTX 5070 8 GB
+RAM: 96 GB DDR5 5600 MHz (2x48 GB)
+Screen: 16" 2560 x 1600 165 Hz
+Storage: Samsung SSD 990 PRO 4 TB
 ```
 
 ## Pixel 8 Pro
@@ -19,6 +23,15 @@ CPU: ARMv9 Google Tensor G3
 RAM: 12 GB 
 Screen: 6.7" Super Actua QHD
 Storage: 128 GB
+```
+
+## Pixel Watch 5
+
+```plaintext
+CPU: Qualcomm Snapdragon W5 Gen 2 Accelerated (4x Cortex-A53 + Cortex-M55 co-processor)
+RAM: 3 GB LPDDR4
+Screen: 45 mm: 456 x 456, LTPO OLED, 1-60 Hz (320 ppi)
+Storage: 64 GB eMMC
 ```
 
 ## Pixel 5
@@ -46,7 +59,7 @@ Storage: 32 GB
 ```plaintext
 CPU: 2.4 GHz ARM Cortex-A76
 RAM: 8 GB
-Storage: 2x2 GB USB drives (RAID)
+Storage: 64 GB Micro SD card. 2x2 GB USB drives (RAID)
 Sensors: Webcam, DHT22 (Temperature & Humidity), Microphone
 ```
 
@@ -189,6 +202,7 @@ Pentium 90, 486DX33, 386, Rekenhout
 
 I have also owned these devices:
 
+* System76 Serval WS (2024)
 * MacBook Pro 13" (2017)
 * MacBook Pro 21" (2012)
 * MacBook (2009)

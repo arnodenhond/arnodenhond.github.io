@@ -1,3 +1,8 @@
+---
+title: About me
+layout: default
+---
+
 # About me
 
 As a highly creative and experienced Android developer, I bring years of expertise in delivering fast and innovative solutions using Kotlin and Jetpack Compose.
@@ -8,20 +13,21 @@ My unique problem-solving approach allows me to build apps quickly while craftin
 
 I work closely with companies to reduce time to market and create standout mobile experiences that truly drive results.
 
-![](https://skillicons.dev/icons?i=java,eclipse,kotlin,androidstudio,cpp,firebase,gcp,git,gradle,ubuntu,vim,arduino,raspberrypi align="center")
+<img class="skills-icons" src="https://skillicons.dev/icons?i=androidstudio,arduino,cpp,cloudflare,cmake,discord,docker,eclipse,fediverse,firebase,gcp,git,github,gitlab,gmail,gradle,html,idea,ai,java,jenkins,kotlin,linkedin,linux,md,mastodon,notion,obsidian,py,raspberrypi,stackoverflow,tensorflow,ubuntu,vim,vscode" alt="Skills and tools">
 
-# [My Badges](mybadges)
+## [My Badges](mybadges.html)
 
-# My Networks
+## RSS Feeds
 
-* [LinkedIn](https://www.linkedin.com/in/arnodenhond/)
-* [Mastodon](https://androiddev.social/@arnodenhond)
-* [YouTube](https://www.youtube.com/@arnodenhond)
-* [Google Developer](https://g.dev/arnodenhond)
-* [GitLab](https://gitlab.com/arnodenhond)
-* [GitHub](https://github.com/arnodenhond)
+- [Blog](/feed.xml)
+- [GitHub](https://github.com/arnodenhond.atom)
+- [GitLab](https://gitlab.com/arnodenhond.atom)
+- [Codeberg](https://codeberg.org/arnodenhond.atom)
+- [Mastodon](https://androiddev.social/@arnodenhond.rss)
+- [YouTube](https://www.youtube.com/feeds/videos.xml?channel_id=UCDcl5FnVWKCTkXOMyjdN6sg)
+- [Stack Overflow](https://stackoverflow.com/feeds/user/344574)
 
-# Contact Me
+## Contact Me
 
 [GPG Public Key](https://gitlab.com/arnodenhond.gpg)
 

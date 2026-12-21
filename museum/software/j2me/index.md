@@ -1,11 +1,8 @@
 ---
 title: J2ME
 layout: default
+toc: true
 ---
-
-# J2ME
-
-{:toc}
 
 I made my first J2ME (midp1.0) application on a palm pilot in 2002.
 
@@ -55,7 +52,7 @@ Can show week, month and year graphs for selected keywords.
 
 standalone zql, history graph
 
-[ASS.jar](ASS.jar)
+[ASS.JAR](ASS.JAR)
 [source](ASS_source.zip)
     
 ## W-Mobile (2009)
