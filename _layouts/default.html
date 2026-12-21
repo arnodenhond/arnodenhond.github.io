@@ -8,11 +8,7 @@
   <main class="content">
     {% if page.toc %}
       <h1 class="page-title">{{ page.title }}</h1>
-      <nav class="table-of-contents" aria-label="Table of Contents">
-        <p class="toc-title">Table of Contents</p>
-        {{ content | toc_only }}
-      </nav>
-      {{ content | inject_anchors }}
+      {{ content }}
     {% else %}
       {{ content }}
     {% endif %}

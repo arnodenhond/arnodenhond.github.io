@@ -4,6 +4,13 @@ layout: default
 toc: true
 ---
 
+<nav class="table-of-contents" aria-label="Table of Contents" markdown="1">
+<p class="toc-title">Table of Contents</p>
+
+* Contents
+{:toc}
+</nav>
+
 I made my first J2ME (midp1.0) application on a palm pilot in 2002.
 
 My latest JME work involved the LightWeightUserInterfaceToolkit in 2008.

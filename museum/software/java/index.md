@@ -4,6 +4,13 @@ layout: default
 toc: true
 ---
 
+<nav class="table-of-contents" aria-label="Table of Contents" markdown="1">
+<p class="toc-title">Table of Contents</p>
+
+* Contents
+{:toc}
+</nav>
+
 ## CSRtool user documentation (2005)
   
 Sun Certified Java Developer Assignment

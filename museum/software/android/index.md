@@ -4,6 +4,13 @@ layout: default
 toc: true
 ---
 
+<nav class="table-of-contents" aria-label="Table of Contents" markdown="1">
+<p class="toc-title">Table of Contents</p>
+
+* Contents
+{:toc}
+</nav>
+
 ## GraphView (2010)
 
 GraphView is a custom View which easily creates Graphs.Just supply an array of values and they will be displayed in the graph.

@@ -4,6 +4,13 @@ title: Hardware
 toc: true
 ---
 
+<nav class="table-of-contents" aria-label="Table of Contents" markdown="1">
+<p class="toc-title">Table of Contents</p>
+
+* Contents
+{:toc}
+</nav>
+
 ## Framework Laptop 16
 
 [Framework Laptop 16](https://frame.work/laptop16)

@@ -10,17 +10,13 @@ markdown: kramdown
 kramdown:
   input: GFM
   auto_ids: true
+  toc_levels: 2..6
 
 email: arnodenhond@gmail.com
 
 plugins:
   - jekyll-feed
   - jekyll-sitemap
-  - jekyll-toc
-
-toc:
-  min_level: 2
-  max_level: 6
 
 collections:
   projects:
