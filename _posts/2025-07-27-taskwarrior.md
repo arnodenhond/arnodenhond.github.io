@@ -11,6 +11,10 @@ status:
   - published
 tags:
   - task_management
+  - taskwarrior
+  - productivity
+  - command_line
+  - open_source
 reading_time: 5
 cover_image: "/assets/img/blog/2025-07-27-taskwarrior/cover.png"
 ---

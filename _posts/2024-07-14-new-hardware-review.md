@@ -20,6 +20,11 @@ status:
 tags:
   - system_76
   - pixel_8_pro
+  - hardware
+  - linux
+  - command_line
+  - open_source
+  - technology_history
 reading_time: 5
 cover_image: "/assets/img/blog/2024-07-14-new-hardware-review/cover.jpeg"
 ---

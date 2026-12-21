@@ -1,37 +1,109 @@
 ---
 title: About me
 layout: default
-description: Learn about Arno den Hond, an experienced Android developer focused on Kotlin, Jetpack Compose, and polished mobile apps.
+description: Curriculum vitae for Arno den Hond, an Android developer focused on Kotlin, Jetpack Compose, and polished mobile apps.
 ---
 
-# About me
+# {{ site.author | escape }}
 
-As a highly creative and experienced Android developer, I bring years of expertise in delivering fast and innovative solutions using Kotlin and Jetpack Compose.
+<p class="cv-headline">{{ site.data.cv.profile.headline | escape }}</p>
 
-Having successfully published apps on the Google Play Store and collaborated with large teams for big companies, I offer a deep understanding of Android development at all scales.
+## Profile
 
-My unique problem-solving approach allows me to build apps quickly while crafting modern, engaging UI/UX designs.
+{% for paragraph in site.data.cv.profile.summary %}
+<p>{{ paragraph | escape }}</p>
+{% endfor %}
 
-I work closely with companies to reduce time to market and create standout mobile experiences that truly drive results.
+## Skills
 
-<img class="skills-icons" src="https://skillicons.dev/icons?i=androidstudio,arduino,cpp,cloudflare,cmake,discord,docker,eclipse,fediverse,firebase,gcp,git,github,gitlab,gmail,gradle,html,idea,ai,java,jenkins,kotlin,linkedin,linux,md,mastodon,notion,obsidian,py,raspberrypi,stackoverflow,tensorflow,ubuntu,vim,vscode" alt="Skills and tools">
+{% for group in site.data.cv.skills %}
+### {{ group.category | escape }}
 
-## [My Badges](mybadges.html)
+<ul class="cv-skill-list">
+  {% for skill in group.skills %}
+  <li>{{ skill | escape }}</li>
+  {% endfor %}
+</ul>
+{% endfor %}
+
+{% if site.data.cv.experience.size > 0 %}
+<section class="cv-section">
+  <h2>Experience</h2>
+  {% for entry in site.data.cv.experience %}
+  <article class="cv-entry">
+    <h3>{{ entry.role | escape }}{% if entry.organization %} · {{ entry.organization | escape }}{% endif %}</h3>
+    {% if entry.period or entry.location %}
+    <p class="cv-entry-meta">
+      {% if entry.period %}{{ entry.period | escape }}{% endif %}
+      {% if entry.period and entry.location %} · {% endif %}
+      {% if entry.location %}{{ entry.location | escape }}{% endif %}
+    </p>
+    {% endif %}
+    {% if entry.summary %}<p>{{ entry.summary | escape }}</p>{% endif %}
+    {% if entry.highlights %}
+    <ul>
+      {% for highlight in entry.highlights %}
+      <li>{{ highlight | escape }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if site.data.cv.education.size > 0 %}
+<section class="cv-section">
+  <h2>Education</h2>
+  {% for entry in site.data.cv.education %}
+  <article class="cv-entry">
+    <h3>{{ entry.qualification | escape }}{% if entry.institution %} · {{ entry.institution | escape }}{% endif %}</h3>
+    {% if entry.period or entry.location %}
+    <p class="cv-entry-meta">
+      {% if entry.period %}{{ entry.period | escape }}{% endif %}
+      {% if entry.period and entry.location %} · {% endif %}
+      {% if entry.location %}{{ entry.location | escape }}{% endif %}
+    </p>
+    {% endif %}
+    {% if entry.details %}<p>{{ entry.details | escape }}</p>{% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if site.data.cv.certifications.size > 0 %}
+<section class="cv-section">
+  <h2>Certifications</h2>
+  <ul>
+    {% for certification in site.data.cv.certifications %}
+    <li>
+      {{ certification.name | escape }}
+      {% if certification.issuer %} · {{ certification.issuer | escape }}{% endif %}
+      {% if certification.year %} ({{ certification.year | escape }}){% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+## More
+
+<p><a href="{{ site.data.cv.profile.badges_url | relative_url }}">My badges and achievements</a></p>
 
 ## RSS Feeds
 
-- [Blog](/feed.xml)
-- [GitHub](https://github.com/arnodenhond.atom)
-- [GitLab](https://gitlab.com/arnodenhond.atom)
-- [Codeberg](https://codeberg.org/arnodenhond.atom)
-- [Mastodon](https://androiddev.social/@arnodenhond.rss)
-- [YouTube](https://www.youtube.com/feeds/videos.xml?channel_id=UCDcl5FnVWKCTkXOMyjdN6sg)
-- [Stack Overflow](https://stackoverflow.com/feeds/user/344574)
+<ul>
+  {% for feed in site.data.cv.feeds %}
+  <li><a href="{{ feed.url }}">{{ feed.title | escape }}</a></li>
+  {% endfor %}
+</ul>
 
-## Contact Me
+## Contact
 
-[GPG Public Key](https://gitlab.com/arnodenhond.gpg)
-
-![](vcardQR.jpeg)
-
-[vCard](arnodenhond.vcf)
+<p>Email: <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a></p>
+<ul>
+  {% for contact in site.data.cv.contact.links %}
+  <li><a href="{{ contact.url | relative_url }}">{{ contact.title | escape }}</a></li>
+  {% endfor %}
+</ul>
+<img class="cv-contact-qr" src="{{ site.data.cv.contact.qr_image | relative_url }}" alt="QR code for Arno den Hond's vCard">

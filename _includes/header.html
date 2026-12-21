@@ -1,7 +1,10 @@
 <nav class="navbar">
-  <a class="site-brand" href="{{ "/" | relative_url }}" aria-label="{{ site.title }} home">
+  <a class="site-brand" href="{{ "/" | relative_url }}" aria-label="{{ site.author | escape }} home">
     <img class="site-logo" src="{{ '/assets/site-logo.jpg' | relative_url }}" alt="">
-    <span class="site-title">{{ site.title }}</span>
+    <span class="site-brand-copy">
+      <span class="site-title">{{ site.author | escape }}</span>
+      <span class="site-subtitle">Software Engineer</span>
+    </span>
   </a>
 
   <div class="nav-links">
@@ -20,8 +23,8 @@
     {% endfor %}
 
     {% if site.data.features.raspi %}
-    <a href="https://raspi.arnodenhond.com" target="_blank" rel="noopener">
-      Raspberry Pi
+    <a href="https://raspi.arnodenhond.com" target="_blank" rel="noopener noreferrer">
+      Raspberry Pi <span class="new-tab-icon" aria-hidden="true">↗</span><span class="visually-hidden">(opens in a new tab)</span>
     </a>
     {% endif %}
   </div>

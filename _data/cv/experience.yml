@@ -1,0 +1,9 @@
+# Add roles as list items. Use period values such as "2020-2023" or "2023-Present".
+# - role: [job title]
+#   organization: [company]
+#   location: [city, country]
+#   period: [start-end]
+#   summary: [short role summary]
+#   highlights:
+#     - [achievement or responsibility]
+[]

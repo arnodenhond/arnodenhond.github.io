@@ -35,6 +35,11 @@ body {
   line-height: 1.6;
 }
 
+:focus-visible {
+  outline: 3px solid #ffd166;
+  outline-offset: 3px;
+}
+
 /* Top navigation */
 .navbar {
   display: flex;
@@ -57,6 +62,11 @@ body {
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+.new-tab-icon {
+  font-size: 0.7em;
+  vertical-align: super;
 }
 
 .site-brand {
@@ -82,7 +92,23 @@ body {
   gap: 8px 16px;
 }
 
-.site-title { font-weight: 700; }
+.site-brand-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 44px;
+  line-height: 1.2;
+}
+
+.site-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.site-subtitle {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
 
 /* Main content container */
 .content {
@@ -139,7 +165,6 @@ body {
   margin-bottom: 48px;
   background: var(--card);
   border-radius: var(--radius);
-  overflow: hidden;
   box-shadow: var(--shadow);
   border: 1px solid rgba(255,255,255,0.03);
 }
@@ -151,8 +176,69 @@ body {
   background: #0a0f12;
 }
 
+.blog-card img {
+  border-radius: var(--radius) 0 0 var(--radius);
+}
+
 .blog-card > a {
   flex: 0 0 240px;
+}
+
+.related-posts {
+  margin: 3rem 0 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+
+.related-posts h2 {
+  margin: 0 0 1rem;
+}
+
+.related-post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--gap);
+}
+
+.related-post-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.related-post-image {
+  display: block;
+}
+
+.related-post-image img {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  background: #0a0f12;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.related-post-info {
+  flex: 1;
+  padding: 16px;
+}
+
+.related-post-info h3 {
+  margin: 0 0 8px;
+}
+
+.related-post-info a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+.related-post-info a:hover {
+  text-decoration: underline;
 }
 
 .blog-intro-separator {
@@ -160,6 +246,55 @@ body {
   border-top: 1px solid rgba(255,255,255,0.12);
   margin: 32px 0;
 }
+
+.post-activity {
+  margin-top: 3rem;
+}
+
+.post-activity h2 {
+  margin-bottom: 12px;
+}
+
+.post-heatmap {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 4px;
+  font-size: 12px;
+}
+
+.post-heatmap th {
+  padding: 0;
+  font-weight: 400;
+}
+
+.post-heatmap th:first-child {
+  width: 40px;
+}
+
+.month-label {
+  color: var(--muted);
+  font-size: 10px;
+  text-align: center;
+}
+
+.year-label {
+  color: var(--muted);
+  text-align: left;
+}
+
+.heat-cell {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 3px;
+}
+
+.level-0 { background: #8c959f25; }
+.level-1 { background: #0e4429; }
+.level-2 { background: #006d32; }
+.level-3 { background: #26a641; }
+.level-4 { background: #39d353; }
 
 .project-grid {
   display: grid;
@@ -181,6 +316,7 @@ body {
   height: 200px;
   object-fit: cover;
   background: #0a0f12;
+  border-radius: var(--radius) var(--radius) 0 0;
 }
 
 .project-info {
@@ -271,11 +407,64 @@ body {
   height: 100%;
 }
 
-.skills-icons {
+.video-container iframe:focus-visible {
+  outline-offset: -4px;
+}
+
+.cv-headline {
+  color: var(--muted);
+  font-size: 1.2rem;
+}
+
+.cv-section {
+  margin: 2rem 0;
+}
+
+.cv-entry {
+  margin-bottom: 1.5rem;
+}
+
+.cv-entry h3 {
+  margin-bottom: 0.25rem;
+}
+
+.cv-entry-meta {
+  color: var(--muted);
+}
+
+.cv-skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-skill-list li {
+  padding: 0.2rem 0.65rem;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.cv-contact-qr {
   display: block;
+  width: 160px;
   max-width: 100%;
   height: auto;
-  margin: 0 auto;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* Responsive */
@@ -283,6 +472,7 @@ body {
   .post-card { flex-direction: column; }
   .post-card img { width: 100%; height: 200px; }
   .blog-card > a { flex-basis: auto; }
+  .blog-card img { border-radius: var(--radius) var(--radius) 0 0; }
   .nav-links { justify-content: flex-start; }
 }
 

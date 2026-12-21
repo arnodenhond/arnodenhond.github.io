@@ -1,0 +1,82 @@
+- category: Mobile development
+  skills:
+    - Android
+    - Jetpack Compose
+    - Material 3
+    - Android Studio
+    - Gradle
+    - Android app modularization
+    - Large-screen Android layouts
+    - Themeable app interfaces
+    - Google Play publishing
+    - Puzzle game logic
+- category: Android platforms and APIs
+  skills:
+    - Wear OS
+    - Wear OS Tiles
+    - Android TV
+    - Android Auto
+    - Android Shortcut API
+    - Android Photo Picker
+    - Android app widgets
+    - Android notifications
+    - Google Play Install Referrer API
+    - Installed-app queries
+    - Android boot receivers
+    - Local media storage and cleanup
+- category: Programming languages and formats
+  skills:
+    - C++
+    - Java
+    - Kotlin
+    - Python
+    - HTML
+    - Markdown
+- category: Location, mapping, and sensors
+  skills:
+    - Android location APIs
+    - GPS integration
+    - Compass sensor integration
+    - MapLibre
+- category: Data and visualization
+  skills:
+    - Database-backed mobile apps
+    - Charts and data visualization
+- category: Embedded systems
+  skills:
+    - Arduino development
+    - Real-time clock integration
+    - LED matrix displays
+    - Serial communication
+    - EEPROM and PROGMEM storage
+- category: Tools and platforms
+  skills:
+    - Cloudflare
+    - CMake
+    - Docker
+    - Eclipse
+    - Firebase
+    - Google Cloud Platform
+    - Git
+    - GitHub
+    - GitLab
+    - IntelliJ IDEA
+    - Jenkins
+    - Linux
+    - Pop!_OS
+    - Raspberry Pi
+    - TensorFlow
+    - Ubuntu
+    - Vim
+    - Visual Studio Code
+- category: AI-assisted development
+  skills:
+    - ChatGPT
+    - Gemini in Android Studio
+    - Agentic coding workflows
+- category: Productivity and task management
+  skills:
+    - TaskWarrior
+    - TaskWarrior TUI
+    - TaskWhisperer
+    - WingTask

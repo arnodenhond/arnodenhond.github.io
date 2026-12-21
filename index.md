@@ -26,8 +26,63 @@ Welcome to my blog, where I write about Android development with Kotlin and Jetp
 
     <small>{{ post.date | date: "%B %d, %Y" }}</small>
 
-    <p>{{ post.subtitle }}</p>
+    {% assign post_summary = post.subtitle | default: post.description | markdownify | strip_html | normalize_whitespace | truncatewords: 25 %}
+    {% if post_summary != "" %}
+    <p>{{ post_summary | escape }}</p>
+    {% endif %}
   </div>
 
 </div>
 {% endfor %}
+
+<section class="post-activity" aria-labelledby="post-activity-title">
+  <h2 id="post-activity-title">Posts by month</h2>
+
+  {% assign months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," %}
+  {% assign first_year = site.posts.last.date | date: "%Y" | plus: 0 %}
+  {% assign last_year = site.time | date: "%Y" | plus: 0 %}
+  {% assign groups = site.posts | group_by_exp: "post", "post.date | date: '%Y-%m'" %}
+
+  <table class="post-heatmap">
+    <caption class="visually-hidden">Monthly blog post counts by year, from {{ first_year }} to {{ last_year }}</caption>
+    <thead>
+      <tr>
+        <th scope="col"></th>
+        {% for month in months %}
+        <th scope="col" class="month-label">{{ month }}</th>
+        {% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for year in (first_year..last_year) %}
+      <tr>
+        <th scope="row" class="year-label">{{ year }}</th>
+        {% for month in (1..12) %}
+          {% assign mm = month | prepend: "0" | slice: -2, 2 %}
+          {% assign key = year | append: "-" | append: mm %}
+          {% assign group = groups | where: "name", key | first %}
+          {% assign count = group.size | default: 0 %}
+
+          {% assign level = 0 %}
+          {% if count >= 6 %}
+            {% assign level = 4 %}
+          {% elsif count >= 4 %}
+            {% assign level = 3 %}
+          {% elsif count >= 2 %}
+            {% assign level = 2 %}
+          {% elsif count == 1 %}
+            {% assign level = 1 %}
+          {% endif %}
+
+          <td>
+            <span class="heat-cell level-{{ level }}"
+                  role="img"
+                  title="{{ key }}: {{ count }} posts"
+                  aria-label="{{ key }}: {{ count }} posts"></span>
+          </td>
+        {% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>

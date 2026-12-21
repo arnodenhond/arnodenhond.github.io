@@ -1,0 +1,6 @@
+qr_image: /about/vcardQR.jpeg
+links:
+  - title: GPG Public Key
+    url: https://gitlab.com/arnodenhond.gpg
+  - title: vCard
+    url: /about/arnodenhond.vcf

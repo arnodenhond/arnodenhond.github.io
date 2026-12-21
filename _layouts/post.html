@@ -18,6 +18,43 @@
       {{ content }}
     </div>
 
+    {% assign related_posts = "" | split: "" %}
+    {% for candidate in site.posts %}
+      {% unless candidate.url == page.url %}
+        {% assign shares_tag = false %}
+        {% for tag in page.tags %}
+          {% if candidate.tags contains tag %}
+            {% assign shares_tag = true %}
+          {% endif %}
+        {% endfor %}
+        {% if shares_tag %}
+          {% assign related_posts = related_posts | push: candidate %}
+        {% endif %}
+      {% endunless %}
+    {% endfor %}
+    {% assign related_posts = related_posts | sample: 3 %}
+
+    {% if related_posts.size > 0 %}
+    <section class="related-posts" aria-labelledby="related-posts-title">
+      <h2 id="related-posts-title">Related posts</h2>
+      <div class="related-post-grid">
+        {% for related in related_posts %}
+        <article class="related-post-card">
+          {% if related.cover_image %}
+          <a class="related-post-image" href="{{ related.url | relative_url }}">
+            <img src="{{ related.cover_image | relative_url }}" alt="" loading="lazy">
+          </a>
+          {% endif %}
+          <div class="related-post-info">
+            <h3><a class="related-post-title" href="{{ related.url | relative_url }}">{{ related.title | escape }}</a></h3>
+            <small>{{ related.date | date: "%B %-d, %Y" }}</small>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
     <p><a href="{{ "/" | relative_url }}">&larr; Back to Blog</a></p>
   </main>
 

@@ -12,6 +12,9 @@ status:
 tags:
   - arduino
   - calendar
+  - embedded_systems
+  - hardware
+  - prime_numbers
 reading_time: 5
 cover_image: "/assets/img/blog/2024-06-18-irregular-countdown-calendar/cover.jpeg"
 ---

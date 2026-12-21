@@ -1,0 +1,7 @@
+# Add education as list items. Use period values such as "2018-2022".
+# - qualification: [degree or qualification]
+#   institution: [school]
+#   location: [city, country]
+#   period: [start-end]
+#   details: [optional relevant details]
+[]

@@ -1,6 +1,17 @@
 ---
 title: "Rebuilding Marble Solitaire with Gemini: My First Experience with an Agentic AI in Android Studio"
 subtitle: "Building a cross-platform game with Gemini—and learning its limits."
+tags:
+  - android
+  - android_development
+  - ai_assisted_development
+  - kotlin
+  - gemini
+  - android_studio
+  - android_tv
+  - wear_os
+  - game_development
+  - app_modularization
 slug: "rebuilding-marble-solitaire-with-gemini-my-first-experience-with-an-agentic-ai-in-android-studio"
 description: |
   The era of AI-assisted coding is progressing. At first, working with AI meant copy-pasting suggestions from a chatbot into your IDE—useful, but clumsy. Now, with Gemini integrated into Android Studio, I experienced a glimpse of what the future of sof...

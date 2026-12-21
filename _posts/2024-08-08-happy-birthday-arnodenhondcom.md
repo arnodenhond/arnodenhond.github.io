@@ -1,6 +1,12 @@
 ---
 title: "Happy Birthday arnodenhond.com"
 subtitle: "Reflecting on 16 Years of Digital Evolution: From Google Domains to Hashnode, and the Ever-Changing Face of My Online Presence"
+tags:
+  - personal_website
+  - domain_names
+  - website_history
+  - blogging
+  - technology_history
 slug: "happy-birthday-arnodenhondcom"
 description: |
   I first registered this domain on the 8th day of the 8th month of 2008 which is exactly 2⁴ years ago, more than a third of my life!
