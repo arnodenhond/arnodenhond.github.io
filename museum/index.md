@@ -1,6 +1,7 @@
 ---
 title: Museum
 layout: default
+description: Explore Arno den Hond's collection of computing history, including vintage hardware and software projects.
 ---
 
 # Museum

@@ -1,6 +1,7 @@
 ---
 title: J2ME
 layout: default
+description: Explore Arno den Hond's Java ME mobile applications, games, and experiments from the early days of mobile development.
 toc: true
 ---
 

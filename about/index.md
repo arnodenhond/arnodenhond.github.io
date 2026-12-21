@@ -1,6 +1,7 @@
 ---
 title: About me
 layout: default
+description: Learn about Arno den Hond, an experienced Android developer focused on Kotlin, Jetpack Compose, and polished mobile apps.
 ---
 
 # About me

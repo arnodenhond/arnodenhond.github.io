@@ -1,6 +1,7 @@
 ---
 title: Turbo Pascal
 layout: default
+description: Explore Turbo Pascal software by Arno den Hond, including BBS utilities and an ANSI animation editor.
 ---
 
 # Turbo Pascal

@@ -1,6 +1,7 @@
 ---
 title: My Badges
 layout: default
+description: Highlights from Arno den Hond's Android development career, including published apps, certifications, and contributions.
 ---
 
 # My Badges

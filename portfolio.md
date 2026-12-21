@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Portfolio
+description: Explore Android apps and software projects by Arno den Hond, including project details, platforms, and technologies.
 ---
 
 # Portfolio

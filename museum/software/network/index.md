@@ -1,6 +1,7 @@
 ---
 title: Network
 layout: default
+description: Explore networking projects by Arno den Hond, including mesh networking, chat clients, and simulation tools.
 toc: true
 ---
 

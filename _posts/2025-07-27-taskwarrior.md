@@ -52,4 +52,4 @@ My self-imposed rules for TaskWarrior are:
 
 Give it a try!
 
-# [taskwarrior.org](http://taskwarrior.org)
+[taskwarrior.org](http://taskwarrior.org)

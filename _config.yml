@@ -1,6 +1,9 @@
 title: arnodenhond.com
-description: Android
+description: >-
+  Android developer building mobile apps with Kotlin and Jetpack Compose.
+  Articles on development, AI-assisted coding, hardware, and personal tech projects.
 author: Arno den Hond
+social_image: /assets/site-logo.jpg
 
 url: https://arnodenhond.com
 baseurl: ""   # empty if using root domain

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Hardware
+description: A collection of computers, phones, wearables, and other devices owned by Arno den Hond, past and present.
 toc: true
 ---
 

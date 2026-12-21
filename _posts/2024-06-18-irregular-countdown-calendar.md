@@ -35,7 +35,7 @@ To calculate the next prime (until i'm ~100 years old) its only necessary to tes
 
 {% include youtube.html id="UfQskl_oUsU" title="irregular countdown calendar 2" %}
 
-# Components used
+## Components used
 
 * Arduino Nano
     
@@ -43,11 +43,11 @@ To calculate the next prime (until i'm ~100 years old) its only necessary to tes
     
 * Mod4 Max7219 8x32LED Matrix
 
-# Libraries used
+## Libraries used
 
 [Chronos Library](https://inductive-kickback.com/projects/chronos/) to calculate number of elapsed days.
 
-# Serial I/O
+## Serial I/O
 
 Connect to phone [Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal)
 
@@ -55,7 +55,7 @@ output: current date, days until next prime
 
 input: new current date (RTC does not support time zones)
 
-# Planned improvements
+## Planned improvements
 
 * To resemble pendulum clock, use a sine wave to swing the number across the display rather than bouncing it.
     

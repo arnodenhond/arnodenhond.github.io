@@ -1,6 +1,7 @@
 ---
 title: Android
 layout: default
+description: Explore Android apps and development projects by Arno den Hond, from early apps to utilities and tools.
 toc: true
 ---
 

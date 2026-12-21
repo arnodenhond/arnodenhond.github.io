@@ -1,5 +1,6 @@
 ---
 title: "Vibe Coding ImageShortcut"
+subtitle: "Using AI to modernize my Android image shortcut app."
 slug: "vibe-coding-imageshortcut"
 description: |
   I decided to give "vibe coding" a try and it really works! It was like pair programming with a very experienced developer who has minor brain damage. I used ChatGPT 5 with assistance of Android Studio's Gemini bot.

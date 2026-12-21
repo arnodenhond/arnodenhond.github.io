@@ -1,6 +1,7 @@
 ---
 title: Java
 layout: default
+description: Explore Java software projects by Arno den Hond, including administrative tools, search systems, and developer documentation.
 toc: true
 ---
 
