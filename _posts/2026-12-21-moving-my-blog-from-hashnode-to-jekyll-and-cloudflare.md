@@ -11,6 +11,7 @@ tags:
   - github_copilot
   - ai_assisted_development
   - web_development
+cover_image: "/assets/img/blog/2026-12-21-moving-my-blog-from-hashnode-to-jekyll-and-cloudflare/cover.png"
 ---
 
 If you’re reading this on my website, try clicking on *Portfolio* at the top of the page and then use the back button to return to this article.
