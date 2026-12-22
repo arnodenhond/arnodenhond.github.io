@@ -20,7 +20,7 @@ updated: 2025-09-23
 status:
   - published
 reading_time: 5
-cover_image: "/assets/img/blog/2025-09-23-rebuilding-marble-solitaire-with-gemini-my-first-experience-with-an-agentic-ai-in-android-studio/cover.png"
+image: "/assets/img/blog/2025-09-23-rebuilding-marble-solitaire-with-gemini-my-first-experience-with-an-agentic-ai-in-android-studio/cover.png"
 ---
 The era of AI-assisted coding is progressing. At first, working with AI meant copy-pasting suggestions from a chatbot into your IDE—useful, but clumsy. Now, with Gemini integrated into Android Studio, I experienced a glimpse of what the future of software development might look like: an agentic coding assistant that can see your project, understand its structure, and directly make changes across code and configuration files. It’s a promising leap forward, even if the technology still causes plenty of developer frustration along the way.
 

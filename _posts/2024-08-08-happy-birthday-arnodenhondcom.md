@@ -16,7 +16,7 @@ updated: 2025-08-23
 status:
   - published
 reading_time: 5
-cover_image: "/assets/img/blog/2024-08-08-happy-birthday-arnodenhondcom/cover.png"
+image: "/assets/img/blog/2024-08-08-happy-birthday-arnodenhondcom/cover.png"
 ---
 I first registered this domain on the 8th day of the 8th month of 2008 which is exactly 2⁴ years ago, more than a third of my life!
 

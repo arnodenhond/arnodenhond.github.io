@@ -5,7 +5,7 @@ platforms: Phone/Tablet
 technologies: Pinned Shortcuts, Photo Picker
 packagename: arnodenhond.imageshortcut
 code_repository: https://github.com/arnodenhond/ImageShortcut
-cover_image: "https://play-lh.googleusercontent.com/hno5CwbfU-h_DAKA6sJCGt4Z8U7Zvrf01CVgrabGhtk_EioMqI493bu_pzMCHN7Rnms"
+image: "https://play-lh.googleusercontent.com/hno5CwbfU-h_DAKA6sJCGt4Z8U7Zvrf01CVgrabGhtk_EioMqI493bu_pzMCHN7Rnms"
 first_release: "2011-05-31"
 latest_release: "2025-09-07"
 portfolio_order: 2

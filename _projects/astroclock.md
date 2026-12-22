@@ -5,7 +5,7 @@ platforms: Phone/Tablet, Wear OS, Android TV
 technologies: Location, Graphics, Notifications, Themes
 packagename: arnodenhond.astroclocklite
 code_repository: https://github.com/arnodenhond/AstroClock
-cover_image: "https://play-lh.googleusercontent.com/Lb7u_rZ8ffofKghOUG7XUfUeEVpCfcd_oTChq4kbIyV3pGQmOJjFZ1YzalGLpH0jQtk"
+image: "https://play-lh.googleusercontent.com/Lb7u_rZ8ffofKghOUG7XUfUeEVpCfcd_oTChq4kbIyV3pGQmOJjFZ1YzalGLpH0jQtk"
 first_release: "2009-04-14"
 latest_release: "2025-10-04"
 portfolio_order: 1

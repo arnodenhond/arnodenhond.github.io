@@ -26,7 +26,7 @@ tags:
   - open_source
   - technology_history
 reading_time: 5
-cover_image: "/assets/img/blog/2024-07-14-new-hardware-review/cover.jpeg"
+image: "/assets/img/blog/2024-07-14-new-hardware-review/cover.jpeg"
 ---
 It has now been about a month since I got some new equipment.
 

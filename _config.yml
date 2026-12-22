@@ -2,8 +2,17 @@ title: arnodenhond.com
 description: >-
   Android developer building mobile apps with Kotlin and Jetpack Compose.
   Articles on development, AI-assisted coding, hardware, and personal tech projects.
-author: Arno den Hond
-social_image: /assets/site-logo.jpg
+author:
+  name: Arno den Hond
+  url: https://arnodenhond.com/about/
+logo: /assets/site-logo.jpg
+locale: en_US
+social:
+  links:
+    - https://www.linkedin.com/in/arnodenhond/
+    - https://androiddev.social/@arnodenhond
+    - https://www.youtube.com/@arnodenhond
+    - https://github.com/arnodenhond
 
 url: https://arnodenhond.com
 baseurl: ""   # empty if using root domain
@@ -20,6 +29,7 @@ email: arnodenhond@gmail.com
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-seo-tag
 
 collections:
   projects:
@@ -27,6 +37,10 @@ collections:
     permalink: /:name/
 
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/site-logo.jpg
   - scope:
       path: ""
       type: pages

@@ -16,7 +16,7 @@ tags:
   - command_line
   - open_source
 reading_time: 5
-cover_image: "/assets/img/blog/2025-07-27-taskwarrior/cover.png"
+image: "/assets/img/blog/2025-07-27-taskwarrior/cover.png"
 ---
 Although I’m not always as productive as I’d like to be, I do keep a lot of to-do lists on a multitude of topics. Writing stuff down helps me to fall asleep.
 

@@ -11,9 +11,9 @@ description: Explore Android apps and Raspberry Pi projects by Arno den Hond, in
 {% for project in projects %}
 <article class="post-card project-card">
 
-  {% if project.cover_image %}
+  {% if project.image %}
   <a class="project-card-image" href="{{ project.url | relative_url }}">
-    <img{% if project.cover_fit == "contain" %} style="object-fit: contain;"{% endif %} src="{{ project.cover_image | relative_url }}" alt="{{ project.title }}" loading="lazy">
+    <img{% if project.cover_fit == "contain" %} style="object-fit: contain;"{% endif %} src="{{ project.image | relative_url }}" alt="{{ project.title }}" loading="lazy">
   </a>
   {% endif %}
 

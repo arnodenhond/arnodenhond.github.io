@@ -18,7 +18,7 @@ updated: 2025-09-08
 status:
   - published
 reading_time: 5
-cover_image: "/assets/img/blog/2025-09-08-vibe-coding-imageshortcut/cover.png"
+image: "/assets/img/blog/2025-09-08-vibe-coding-imageshortcut/cover.png"
 ---
 I decided to give "vibe coding" a try and it really works! It was like pair programming with a very experienced developer who has minor brain damage. I used ChatGPT 5 with assistance of Android Studio's Gemini bot.
 

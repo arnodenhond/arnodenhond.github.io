@@ -8,9 +8,9 @@
     <h1 class="post-title">{{ page.title }}</h1>
     <p class="post-date">{{ page.date | date: "%B %-d, %Y" }}</p>
 
-    {% if page.cover_image %}
+    {% if page.image %}
       <div class="post-cover">
-        <img src="{{ page.cover_image | relative_url }}" alt="{{ page.title }}">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.title }}">
       </div>
     {% endif %}
 
@@ -40,9 +40,9 @@
       <div class="related-post-grid">
         {% for related in related_posts %}
         <article class="related-post-card">
-          {% if related.cover_image %}
+          {% if related.image %}
           <a class="related-post-image" href="{{ related.url | relative_url }}">
-            <img src="{{ related.cover_image | relative_url }}" alt="" loading="lazy">
+            <img src="{{ related.image | relative_url }}" alt="" loading="lazy">
           </a>
           {% endif %}
           <div class="related-post-info">

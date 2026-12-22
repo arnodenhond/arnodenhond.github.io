@@ -1,8 +1,8 @@
 <nav class="navbar">
-  <a class="site-brand" href="{{ "/" | relative_url }}" aria-label="{{ site.author | escape }} home">
+  <a class="site-brand" href="{{ "/" | relative_url }}" aria-label="{{ site.author.name | escape }} home">
     <img class="site-logo" src="{{ '/assets/site-logo.jpg' | relative_url }}" alt="">
     <span class="site-brand-copy">
-      <span class="site-title">{{ site.author | escape }}</span>
+      <span class="site-title">{{ site.author.name | escape }}</span>
       <span class="site-subtitle">Software Engineer</span>
     </span>
   </a>

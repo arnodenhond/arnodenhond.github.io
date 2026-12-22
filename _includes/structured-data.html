@@ -7,7 +7,7 @@
     {
       "@type": "Person",
       "@id": "{{ '/' | absolute_url }}#person",
-      "name": {{ site.author | jsonify }},
+      "name": {{ site.author.name | jsonify }},
       "url": {{ '/about/' | absolute_url | jsonify }},
       "email": {{ site.email | prepend: 'mailto:' | jsonify }},
       "jobTitle": {{ site.data.cv.profile.headline | jsonify }},
@@ -64,8 +64,8 @@
       "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
       "dateModified": {{ page.last_modified_at | default: page.updated | default: page.date | date_to_xmlschema | jsonify }},
       "author": { "@id": "{{ '/' | absolute_url }}#person" },
-      "publisher": { "@id": "{{ '/' | absolute_url }}#person" }{% if page.cover_image %},
-      "image": {{ page.cover_image | absolute_url | jsonify }}{% endif %}{% if page.tags %},
+      "publisher": { "@id": "{{ '/' | absolute_url }}#person" }{% if page.image %},
+      "image": {{ page.image | absolute_url | jsonify }}{% endif %}{% if page.tags %},
       "keywords": {{ page.tags | join: ", " | jsonify }}{% endif %}
     }
     {% elsif page.url == "/portfolio.html" %},
@@ -117,8 +117,8 @@
         { "@id": "{{ '/' | absolute_url }}#website" },
         { "@id": "{{ '/portfolio.html' | absolute_url }}#portfolio" }
       ],
-      "subjectOf": { "@id": "{{ structured_page_url }}#source" }{% if page.cover_image %},
-      "image": {{ page.cover_image | absolute_url | jsonify }}{% endif %}{% if page.packagename %},
+      "subjectOf": { "@id": "{{ structured_page_url }}#source" }{% if page.image %},
+      "image": {{ page.image | absolute_url | jsonify }}{% endif %}{% if page.packagename %},
       "identifier": {{ page.packagename | jsonify }}{% endif %}{% if page.technologies %},
       "featureList": {{ page.technologies | jsonify }}{% endif %}
     },

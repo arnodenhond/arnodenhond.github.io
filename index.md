@@ -13,9 +13,9 @@ Welcome to my blog, where I write about Android development with Kotlin and Jetp
 {% for post in site.posts %}
 <div class="post-card blog-card">
 
-  {% if post.cover_image %}
+  {% if post.image %}
   <a href="{{ post.url | relative_url }}">
-    <img src="{{ post.cover_image | relative_url }}" alt="{{ post.title }}">
+    <img src="{{ post.image | relative_url }}" alt="{{ post.title }}">
   </a>
   {% endif %}
 

@@ -16,7 +16,7 @@ tags:
   - hardware
   - prime_numbers
 reading_time: 5
-cover_image: "/assets/img/blog/2024-06-18-irregular-countdown-calendar/cover.jpeg"
+image: "/assets/img/blog/2024-06-18-irregular-countdown-calendar/cover.jpeg"
 ---
 I realized that my life needs a balance between regularity and irregularity.
 

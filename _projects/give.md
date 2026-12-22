@@ -4,7 +4,6 @@ description: A benign pyramid scheme for app developers.
 platforms: Phone/Tablet
 technologies: Install referrer, query installed packages, share link
 packagename: arnodenhond.give
-cover_image: 
 first_release: "2011-06-25"
 latest_release: "2011-06-25"
 portfolio_order: 6

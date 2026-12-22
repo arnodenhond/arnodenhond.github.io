@@ -5,7 +5,7 @@ platforms: Phone/Tablet, Wear OS, Android TV
 technologies: Compose Material 3, App Modularization
 packagename: arnodenhond.marblesolitairelite
 code_repository: https://gitlab.com/arnodenhond/marblesolitaire
-cover_image: "https://play-lh.googleusercontent.com/rxRxIv1pD8Ex31X7OOY6c7BYeASYyN91_gN4GhPGU5Y3PcdIB-qSkHTa9K8kNiWY5fI"
+image: "https://play-lh.googleusercontent.com/rxRxIv1pD8Ex31X7OOY6c7BYeASYyN91_gN4GhPGU5Y3PcdIB-qSkHTa9K8kNiWY5fI"
 first_release: "2009-04-28"
 latest_release: "2025-09-23"
 portfolio_order: 3
