@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Portfolio
-description: Explore Android apps and software projects by Arno den Hond, including project details, platforms, and technologies.
+description: Explore Android apps and Raspberry Pi projects by Arno den Hond, including project details, platforms, and technologies.
 ---
 
 # Portfolio
@@ -33,6 +33,7 @@ description: Explore Android apps and software projects by Arno den Hond, includ
         <dt>Technologies</dt>
         <dd>{{ project.technologies }}</dd>
       </div>
+      {% if project.packagename %}
       <div>
         <dt>Downloads</dt>
         <dd>
@@ -42,14 +43,25 @@ description: Explore Android apps and software projects by Arno den Hond, includ
             loading="lazy">
         </dd>
       </div>
+      {% endif %}
+      {% if project.first_release %}
       <div>
         <dt>First release</dt>
         <dd><time datetime="{{ project.first_release }}">{{ project.first_release }}</time></dd>
       </div>
+      {% endif %}
+      {% if project.latest_release %}
       <div>
         <dt>Latest release</dt>
         <dd><time datetime="{{ project.latest_release }}">{{ project.latest_release }}</time></dd>
       </div>
+      {% endif %}
+      {% if project.source_url %}
+      <div>
+        <dt>Source code</dt>
+        <dd><a href="{{ project.source_url }}">Codeberg</a></dd>
+      </div>
+      {% endif %}
     </dl>
   </div>
 
