@@ -1,0 +1,43 @@
+<dl class="project-details">
+  {% if include.project.platforms %}
+  <div>
+    <dt>Platforms</dt>
+    <dd>{{ include.project.platforms | escape }}</dd>
+  </div>
+  {% endif %}
+  {% if include.project.technologies %}
+  <div>
+    <dt>Technologies</dt>
+    <dd>{{ include.project.technologies | escape }}</dd>
+  </div>
+  {% endif %}
+  {% if include.card and include.project.packagename %}
+  <div>
+    <dt>Downloads</dt>
+    <dd>
+      <img
+        src="https://playbadges.pavi2410.com/badge/downloads?id={{ include.project.packagename | url_encode }}"
+        alt="Google Play download count"
+        loading="lazy">
+    </dd>
+  </div>
+  {% endif %}
+  {% if include.project.first_release %}
+  <div>
+    <dt>First release</dt>
+    <dd><time datetime="{{ include.project.first_release }}">{{ include.project.first_release }}</time></dd>
+  </div>
+  {% endif %}
+  {% if include.project.latest_release %}
+  <div>
+    <dt>Latest release</dt>
+    <dd><time datetime="{{ include.project.latest_release }}">{{ include.project.latest_release }}</time></dd>
+  </div>
+  {% endif %}
+  {% if include.card and include.project.code_repository %}
+  <div>
+    <dt>Source code</dt>
+    <dd><a href="{{ include.project.code_repository | escape }}">View repository</a></dd>
+  </div>
+  {% endif %}
+</dl>

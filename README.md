@@ -84,12 +84,26 @@ first_release: "2026-01-01"
 latest_release: "2026-12-22"
 portfolio_order: 10
 image: "/assets/img/project-cover.png"
+code_repository: https://github.com/example/project
+packagename: com.example.project
+google_play: true
+screenshots:
+  - src: /assets/img/project-preview.png
+    alt: Project dashboard on a phone
+    width: 1080
+    height: 1920
 ---
+
+## Features
 
 Project details...
 ```
 
-The same project file supplies both the portfolio card and the generated project page.
+The portfolio card and `_layouts/project.html` share the project details. The layout renders the title, so start Markdown sections at `##`. Keep project-specific sections like requirements, release notes and privacy policies in the Markdown body.
+
+Omit fields that don't apply. Use `code_repository` for any source host. Set `google_play: true` with `packagename` for a published listing. Use `aptoide_url` for an additional store link. Each optional screenshot needs a `src` and descriptive `alt` text.
+
+The project header picks a badge from the repository hostname and falls back to a text link for other hosts. The PNGs in `assets/img/store-badges/` come from the original [Google Play](https://cdn.hashnode.com/res/hashnode/image/upload/v1757311109260/43de1621-e22b-45a5-b9bf-b8a9eaa86e85.png) and [Aptoide](https://cdn.hashnode.com/res/hashnode/image/upload/v1757503810394/aef9f675-27ba-4a3f-8a31-3a90c373ee79.png) uploads, [rubenpgrady's GitHub badge](https://github.com/rubenpgrady/get-it-on-github), [Ultrasonic's GitLab badge](https://ultrasonic.gitlab.io/assets/img/get-it-on-gitlab.png) and [Codeberg's badge generator](https://get-it-on.codeberg.org/).
 
 ## Site data
 
@@ -101,3 +115,5 @@ The same project file supplies both the portfolio card and the generated project
 ## Deployment
 
 The Jekyll build produces static files in `_site/`. That directory can be deployed to a static host or Cloudflare's static hosting service. Rebuild after adding or changing content.
+
+The site follows [Cloudflare Workers' default HTML handling](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/) (`auto-trailing-slash`). Link to standalone HTML files without the extension, such as `/portfolio` and `/2025/07/27/taskwarrior`. Keep the trailing slash for directory indexes such as `/about/` and `/astroclock/`. Jekyll still writes HTML files on disk. Use `jekyll build` for deployment so canonical links, the feed and the sitemap use the production domain.

@@ -3,18 +3,20 @@ title: "AstroClock"
 description: Astronomical Clock that measures time by astronomical standards (day, moon, year)
 platforms: Phone/Tablet, Wear OS, Android TV
 technologies: Location, Graphics, Notifications, Themes
+google_play: true
+aptoide_url: https://astroclock.en.aptoide.com/
 packagename: arnodenhond.astroclocklite
 code_repository: https://github.com/arnodenhond/AstroClock
 image: "https://play-lh.googleusercontent.com/Lb7u_rZ8ffofKghOUG7XUfUeEVpCfcd_oTChq4kbIyV3pGQmOJjFZ1YzalGLpH0jQtk"
 first_release: "2009-04-14"
 latest_release: "2025-10-04"
 portfolio_order: 1
+screenshots:
+  - src: https://raw.githubusercontent.com/arnodenhond/AstroClock/refs/heads/VersionThree/PromoFiles/sstheme4.png
+    alt: AstroClock showing the day, lunar and annual cycles
+    width: 480
+    height: 800
 ---
-
-# Astronomical Clock
-
-![](https://raw.githubusercontent.com/arnodenhond/AstroClock/refs/heads/VersionThree/PromoFiles/AppIcon512x512.png)
-
 
 Astronomical Clock that shows time by three natural cycles:
 
@@ -41,13 +43,7 @@ Temporarily disabled features:
 
 ---
 
-# Preview
-
-![](https://raw.githubusercontent.com/arnodenhond/AstroClock/refs/heads/VersionThree/PromoFiles/sstheme4.png)
-
----
-
-# Reviews
+## Reviews
 
 Google Play User:
 
@@ -59,7 +55,7 @@ Google Play User:
 
 ---
 
-# Frequently asked questions
+## Frequently asked questions
 
 *How does this clock measure time*
 
@@ -75,28 +71,19 @@ Google Play User:
 
 ---
 
-# Privacy Policy
+## Privacy Policy
 This software does not collect, store, share, or use any personal or sensitive user data.
 Your location needs to be known to show the position of the sun. Your location will never be tracked, shared or used in any other way.
 
 ---
 
-# Permissions
+## Permissions
 
 Location - needed to show the position of the sun.
 
 ---
 
-# App Stores
-
-[![Google Play](https://cdn.hashnode.com/res/hashnode/image/upload/v1757311109260/43de1621-e22b-45a5-b9bf-b8a9eaa86e85.png)](https://play.google.com/store/apps/details?id=arnodenhond.astroclocklite)
-
-[![Aptoide](https://cdn.hashnode.com/res/hashnode/image/upload/v1757503810394/aef9f675-27ba-4a3f-8a31-3a90c373ee79.png)](https://astroclock.en.aptoide.com/)
-
-
----
-
-# Development
+## Development
 
 Package Name: arnodenhond.astroclocklite
 
@@ -109,7 +96,7 @@ Version Code:
 * 22122123 Wear OS
 
 
-## GitHub
+### GitHub
 
 * [Release](https://github.com/arnodenhond/AstroClock/releases/latest)
 ![](https://img.shields.io/github/v/release/arnodenhond/astroclock)
@@ -124,7 +111,7 @@ Version Code:
 ![](https://img.shields.io/github/license/arnodenhond/astroclock)
 
 
-## Technologies used
+### Technologies used
 
 * Location
 
@@ -134,7 +121,7 @@ Version Code:
 
 ---
 
-# Requirements
+## Requirements
 
 * Phone / Tablet: Android 6+
     
@@ -144,7 +131,7 @@ Version Code:
 
 ---
 
-# Version history
+## Version history
 
 * 23060724 2025-10-04 target latest android version phone/tablet version
 

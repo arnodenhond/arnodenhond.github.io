@@ -14,7 +14,7 @@
       {% assign is_active = true %}
     {% elsif item.url == "/" and page.collection == "posts" %}
       {% assign is_active = true %}
-    {% elsif item.url == "/portfolio.html" and page.collection == "projects" %}
+    {% elsif item.url == "/portfolio" and page.collection == "projects" %}
       {% assign is_active = true %}
     {% elsif item.url != "/" and page.url contains item.url %}
       {% assign is_active = true %}

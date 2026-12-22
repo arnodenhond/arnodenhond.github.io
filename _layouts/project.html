@@ -1,0 +1,64 @@
+---
+layout: default
+---
+<article class="project-page">
+  <header class="project-header">
+    {% if page.packagename and page.image and page.image != site.logo %}
+    <img class="project-icon" src="{{ page.image | relative_url | escape }}" alt="" width="108" height="108">
+    {% endif %}
+    <div>
+      <h1>{{ page.title | escape }}</h1>
+      <p>{{ page.description | escape }}</p>
+      {% if page.google_play or page.aptoide_url or page.code_repository %}
+      <div class="project-actions"{% if page.google_play or page.aptoide_url %} id="app-stores"{% endif %}>
+        {% if page.google_play and page.packagename %}
+        <a href="https://play.google.com/store/apps/details?id={{ page.packagename | url_encode }}">
+          <img src="{{ '/assets/img/store-badges/gplay.png' | relative_url }}" width="270" height="80" alt="Get it on Google Play">
+        </a>
+        {% endif %}
+        {% if page.aptoide_url %}
+        <a href="{{ page.aptoide_url | escape }}">
+          <img src="{{ '/assets/img/store-badges/aptoide.png' | relative_url }}" width="270" height="83" alt="Get it on Aptoide">
+        </a>
+        {% endif %}
+        {% if page.code_repository %}
+        {% assign repository = page.code_repository | split: '/' %}
+        <a href="{{ page.code_repository | escape }}">
+          {% case repository[2] %}
+          {% when 'github.com' %}
+          <img class="padded-badge" src="{{ '/assets/img/store-badges/github.png' | relative_url }}" width="646" height="250" alt="View source code on GitHub">
+          {% when 'gitlab.com' %}
+          <img class="padded-badge" src="{{ '/assets/img/store-badges/gitlab.png' | relative_url }}" width="646" height="250" alt="View source code on GitLab">
+          {% when 'codeberg.org' %}
+          <img src="{{ '/assets/img/store-badges/codeberg.png' | relative_url }}" width="564" height="168" alt="View source code on Codeberg">
+          {% else %}
+          Source code
+          {% endcase %}
+        </a>
+        {% endif %}
+      </div>
+      {% endif %}
+    </div>
+  </header>
+
+  {% include project-details.html project=page %}
+
+  {% if page.screenshots %}
+  <section aria-labelledby="preview">
+    <h2 id="preview">Preview</h2>
+    <div class="project-screenshots">
+      {% for screenshot in page.screenshots %}
+      <a href="{{ screenshot.src | relative_url | escape }}">
+        <img src="{{ screenshot.src | relative_url | escape }}" alt="{{ screenshot.alt | escape }}"
+          {% if screenshot.width and screenshot.height %}width="{{ screenshot.width }}" height="{{ screenshot.height }}"{% endif %}
+          loading="lazy">
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {{ content }}
+
+  <p><a href="{{ '/portfolio' | relative_url }}">&larr; Back to portfolio</a></p>
+</article>

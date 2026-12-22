@@ -9,11 +9,5 @@ latest_release: "2011-06-25"
 portfolio_order: 6
 ---
 
-# Privacy policy
+## Privacy policy
 This software does not collect, store, share, or use any personal or sensitive user data.
-
----
-
-First version: 2011-06-25
-
-Latest version: 2011-06-25

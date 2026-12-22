@@ -33,7 +33,7 @@ Sun Certified Java Developer Assignment
 
 [extractor.zip](extractor.zip)
 
-[user guide](userguide.html)
+[user guide](userguide)
 
 [choices](choices.txt)
     
@@ -76,7 +76,7 @@ web search engine that allows setting of a weight to search keywords giving resu
 
 ![](zqlclientdiagram.jpg) 
 
-[javadoc](ZQLClient.html)
+[javadoc](ZQLClient)
 
 [zqlclient.zip](zqlclient.zip)
 
@@ -88,7 +88,7 @@ web search engine that allows setting of a weight to search keywords giving resu
 
 ### Database
 
-[javadoc](ASS.html)
+[javadoc](ASS)
 
 [ass.txt](ass.txt)
 

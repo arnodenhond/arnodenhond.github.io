@@ -54,7 +54,7 @@ Despite the frustration, the potential is obvious. An AI that can work directly 
 
 That’s why for my next experiment, I plan to try a local, offline agentic assistant—something like [Continue.dev](http://Continue.dev), which integrates with IntelliJ. If Gemini showed me the promise of this new paradigm, a local tool might show me its true potential.
 
-[Info Page](https://arnodenhond.com/marblesolitaire)
+[Info Page](/marblesolitaire/)
 
 [Google Play](https://play.google.com/store/apps/details?id=arnodenhond.marblesolitairelite)
 

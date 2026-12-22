@@ -50,7 +50,7 @@ bluetooth replication, genetic algorithm
 
 ![](evolvagotchi.jpg)
 
-[Evolvagotchi](evolvagotchi.html)
+[Evolvagotchi](evolvagotchi)
     
 ## TaalGids (2005)
 

@@ -420,11 +420,79 @@ body {
   margin: 1rem 0;
 }
 
-.project-image {
-  display: block;
+.project-page {
+  overflow-wrap: anywhere;
+}
+
+.project-header {
+  display: flex;
+  gap: var(--gap);
+  align-items: center;
+}
+
+.project-icon {
+  flex: none;
+  border-radius: 22%;
+}
+
+.project-header h1 { margin: 0; line-height: 1.2; }
+.project-header p { margin: 0.5rem 0 0; color: var(--muted); }
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.project-actions a {
+  width: 11.75rem;
   max-width: 100%;
-  height: auto;
-  margin: 1rem auto;
+  overflow: hidden;
+  border-radius: var(--radius);
+  color: var(--link);
+}
+
+.project-actions a:not(:only-child) {
+  width: clamp(9rem, calc((100% - 0.75rem) / 2), 11.75rem);
+}
+
+.project-actions a:hover { outline: 2px solid var(--link); }
+
+.project-actions img {
+  display: block;
+  width: 100%;
+}
+
+/* GitHub and GitLab have a 41px transparent margin around a 564px-wide badge. */
+.project-actions .padded-badge {
+  max-width: none;
+  width: calc(100% * 646 / 564);
+  margin: calc(-100% * 41 / 564);
+}
+
+.project-page .project-details {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  margin: 2rem 0;
+  padding: 1.25rem 0;
+  border-block: 1px solid #303943;
+}
+
+.project-screenshots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.project-screenshots img {
+  width: auto;
+  display: block;
+  max-height: 26rem;
+  margin: auto;
+  border-radius: var(--radius);
 }
 
 .video-container {
@@ -519,6 +587,8 @@ body {
 
 /* Responsive */
 @media (max-width: 700px) {
+  .project-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .project-icon { width: 76px; }
   .post-card { flex-direction: column; }
   .post-card img { width: 100%; height: 200px; }
   .blog-card > a { flex-basis: auto; }

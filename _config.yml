@@ -16,6 +16,7 @@ social:
 
 url: https://arnodenhond.com
 baseurl: ""   # empty if using root domain
+permalink: /:year/:month/:day/:title
 
 markdown: kramdown
 
@@ -55,4 +56,4 @@ defaults:
       path: ""
       type: projects
     values:
-      layout: default
+      layout: project

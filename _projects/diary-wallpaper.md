@@ -3,13 +3,11 @@ title: Diary Wallpaper
 description: Turns the Obsidian note you wrote a year ago today into a new desktop wallpaper every midnight.
 platforms: Raspberry Pi OS (Trixie)
 technologies: Python, Obsidian, OpenAI API, systemd
-source_url: https://codeberg.org/arnodenhond/diary-wallpaper
+code_repository: https://codeberg.org/arnodenhond/diary-wallpaper
 image: /assets/img/canal-evening.png
 cover_fit: contain
 portfolio_order: 7
 ---
-
-# Diary Wallpaper
 
 <img src="{{ page.image | relative_url }}" alt="A ginger cat sits beside tea, bread and yellow tulips at a window overlooking a canal at dusk." width="1672" height="941" style="display: block; margin: 1.5rem auto;">
 
@@ -25,4 +23,4 @@ A systemd timer runs the script once a day. When the desktop starts, it restores
 
 The script sends the selected diary text to OpenAI for image generation. It requires an API key and uses paid API credits.
 
-[Source code and installation instructions on Codeberg]({{ page.source_url }})
+[Source code and installation instructions on Codeberg]({{ page.code_repository }})

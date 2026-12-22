@@ -36,7 +36,7 @@ Major improvements over the old version:
 
 In this first version, the shortcuts can only be created with a dedicated button but in the next versions I plan to bring back the *share from gallery* and widget style *create shortcut* features as well as cropping the shortcut's preview image. I'm not sure if the app should also support video files as these are often much bigger than images and keeping a copy would be inefficient.
 
-[More Info Here](https://arnodenhond.com/imageshortcut)
+[More Info Here](/imageshortcut/)
 
 ---
 

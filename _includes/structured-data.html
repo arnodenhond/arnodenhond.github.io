@@ -68,7 +68,7 @@
       "image": {{ page.image | absolute_url | jsonify }}{% endif %}{% if page.tags %},
       "keywords": {{ page.tags | join: ", " | jsonify }}{% endif %}
     }
-    {% elsif page.url == "/portfolio.html" %},
+    {% elsif page.url == "/portfolio" %},
     {
       "@type": "CollectionPage",
       "@id": "{{ structured_page_url }}#portfolio",
@@ -115,7 +115,7 @@
       "author": { "@id": "{{ '/' | absolute_url }}#person" },
       "isPartOf": [
         { "@id": "{{ '/' | absolute_url }}#website" },
-        { "@id": "{{ '/portfolio.html' | absolute_url }}#portfolio" }
+        { "@id": "{{ '/portfolio' | absolute_url }}#portfolio" }
       ],
       "subjectOf": { "@id": "{{ structured_page_url }}#source" }{% if page.image %},
       "image": {{ page.image | absolute_url | jsonify }}{% endif %}{% if page.packagename %},

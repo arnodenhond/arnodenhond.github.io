@@ -1,8 +1,9 @@
 ---
 title: "SignPost"
-description: Customizable Compass that indicates direction and distance to your favorite destinations in a radarview.
+description: A customizable compass that shows the direction and distance to your favorite destinations on a radar display.
 platforms: Phone/Tablet, Wear OS, Android Auto
-technologies: Location, Maps, Compass, Color Picker
+technologies: Location, MapLibre, Compass, Color Picker
+google_play: true
 packagename: nl.arnorob.pointlite
 image: "https://play-lh.googleusercontent.com/Nkagnkzzj19N21XjgkB_ez2PW_37XMwfTLjYwbLkKMzJJ2Q5ZR4hyZ8EhLpwm_s5uEg"
 first_release: "2009-09-17"
@@ -10,35 +11,13 @@ latest_release: "2023-01-20"
 portfolio_order: 4
 ---
 
-# Automotive
+Developed in collaboration with Rob van der Veer. SignPost placed in the top 50% of the Android Developer Challenge.
 
-# Phone / Tablet
+## Requirements
 
-# WearOS
-
-MapLibre
-
-# Requirements
-
-Hardware:
-
-* GPS (or other positioning system)
-    
+* GPS or another positioning system
 * Compass
-    
 
-Android version
-
-> 
-> Developed in collaboration with Rob van der Veer
-> 
-> Top 50% Android Developer Challenge
-
-# Version History
-First version: 2009-09-17
-
-Latest version: 2023-01-20
-
-# Privacy Policy
+## Privacy Policy
 
 This software does not collect, store, share, or use any personal or sensitive user data.
