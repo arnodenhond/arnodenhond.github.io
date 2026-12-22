@@ -157,7 +157,7 @@ My four computers in 1996 or 1997, connected by BNC Ethernet: Pentium 90, 486DX3
 </article>
 </div>
 
-## Older Devices (incomplete)
+## Older Devices
 
 <div class="project-grid museum-device-grid" markdown="1">
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -167,6 +167,13 @@ My four computers in 1996 or 1997, connected by BNC Ethernet: Pentium 90, 486DX3
 ### Android Developer Phone 1
 
 Android 1.6 · January 5th, 2009
+
+```plaintext
+CPU: Qualcomm MSM7201A, 528 MHz ARM11
+RAM: 192 MB
+Display: 3.2" TFT, 320 x 480
+Storage: 256 MB internal flash; microSD expansion
+```
 
 </div>
 </article>
@@ -178,6 +185,13 @@ Android 1.6 · January 5th, 2009
 
 Android 2.2 · December 15, 2009
 
+```plaintext
+CPU: TI OMAP3430, 550 MHz Cortex-A8
+RAM: 256 MB
+Display: 3.7" TFT, 480 x 854
+Storage: 133 MB user-accessible; microSD expansion
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -187,6 +201,13 @@ Android 2.2 · December 15, 2009
 ### X10 Mini Pro
 
 Android 2.1 · July 2nd, 2010
+
+```plaintext
+CPU: Qualcomm MSM7227, 600 MHz ARM11
+RAM: 128 MB
+Display: 2.55" TFT, 240 x 320
+Storage: 256 MB internal; microSD expansion
+```
 
 </div>
 </article>
@@ -198,6 +219,13 @@ Android 2.1 · July 2nd, 2010
 
 Android 2.3.6 · November 5th, 2010
 
+```plaintext
+CPU: Samsung S5PC110 Hummingbird, 1 GHz Cortex-A8
+RAM: 512 MB
+Display: 7" TFT, 1024 x 600
+Storage: 16 or 32 GB; microSD expansion
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -207,6 +235,11 @@ Android 2.3.6 · November 5th, 2010
 ### LiveView
 
 October 7th, 2011
+
+```plaintext
+Display: 1.3" color OLED touchscreen, 128 x 128
+Connectivity: Bluetooth
+```
 
 </div>
 </article>
@@ -228,6 +261,13 @@ Android 2.2 · November 12th, 2011
 
 Android 2.2.2 · August 30th, 2011
 
+```plaintext
+CPU: Qualcomm MSM7227, 600 MHz ARM11
+RAM: 256 MB
+Display: 2.6" TFT, 320 x 240
+Storage: 512 MB internal; microSD expansion
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -237,6 +277,13 @@ Android 2.2.2 · August 30th, 2011
 ### LG Optimus 3D Max P720
 
 Android 2.3.6 · June 2012
+
+```plaintext
+CPU: TI OMAP4430, dual-core 1.2 GHz Cortex-A9
+RAM: 1 GB
+Display: 4.3" 3D IPS LCD, 800 x 480
+Storage: 8 GB internal; microSD expansion
+```
 
 </div>
 </article>
@@ -248,6 +295,13 @@ Android 2.3.6 · June 2012
 
 Android 4.0.3 · December 8th, 2011
 
+```plaintext
+CPU: NVIDIA Tegra 2 T20, dual-core 1 GHz Cortex-A9
+RAM: 1 GB
+Display: 10.1" IPS LCD, 1280 x 800
+Storage: 16 or 32 GB; microSD expansion
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -257,6 +311,12 @@ Android 4.0.3 · December 8th, 2011
 ### I'm Watch Color
 
 August 2012
+
+```plaintext
+Display: 1.54" TFT touchscreen, 240 x 240
+Storage: 4 GB
+Connectivity: Bluetooth 2.1 + EDR, Bluetooth 4.0, ANT+
+```
 
 </div>
 </article>
@@ -268,6 +328,13 @@ August 2012
 
 Android 4.4.2 · April 2014
 
+```plaintext
+CPU: Qualcomm Snapdragon 800, quad-core 2.26 GHz Krait 400
+RAM: 2 GB
+Display: 4.95" IPS LCD, 1920 x 1080
+Storage: 16 or 32 GB
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -276,15 +343,30 @@ Android 4.4.2 · April 2014
 
 ### Moto 360
 
+```plaintext
+CPU: Texas Instruments OMAP3630, 1 GHz Cortex-A8
+RAM: 512 MB
+Display: 1.56" LCD, 320 x 290
+Storage: 4 GB
+Connectivity: Bluetooth 4.0 LE, Wi-Fi
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
 <div class="project-card-image"><img src="{{ '/museum/hardware/nexus7.jpg' | relative_url }}" alt="Nexus 7" loading="lazy"></div>
 <div class="post-info project-info" markdown="1">
 
-### Nexus 7
+### Nexus 7 (2013)
 
 April 2014
+
+```plaintext
+CPU: Qualcomm Snapdragon S4 Pro, quad-core 1.5 GHz
+RAM: 2 GB
+Display: 7" IPS LCD, 1920 x 1200
+Storage: 16 or 32 GB
+```
 
 </div>
 </article>
@@ -296,6 +378,13 @@ April 2014
 
 September 2015
 
+```plaintext
+CPU: Qualcomm Snapdragon 805, quad-core 2.7 GHz Krait 450
+RAM: 3 GB
+Display: 5.96" AMOLED, 2560 x 1440
+Storage: 32 or 64 GB
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -306,6 +395,13 @@ September 2015
 
 November 2016
 
+```plaintext
+CPU: Qualcomm Snapdragon 821, quad-core up to 2.15 GHz
+RAM: 4 GB
+Display: 5.5" AMOLED, 2560 x 1440
+Storage: 32 or 128 GB
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -314,13 +410,20 @@ November 2016
 
 ### Nokia 6600
 
+```plaintext
+CPU: 104 MHz ARM9
+RAM: 6 MB internal memory
+Display: 2.1" TFT, 176 x 208
+Storage: 32 MB RS-MMC card included; expandable
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
 <div class="project-card-image"><img src="{{ '/museum/hardware/JasperS20.jpg' | relative_url }}" alt="Savaje Jasper S20" loading="lazy"></div>
 <div class="post-info project-info" markdown="1">
 
-### Savaje Jasper S20
+### SavaJe Jasper S20
 
 </div>
 </article>
@@ -330,6 +433,12 @@ November 2016
 
 ### Nokia 7650
 
+```plaintext
+CPU: 104 MHz ARM9
+Display: 2.1" TFT, 176 x 208
+Memory: 4 MB internal (3.4 MB available to the user); no memory-card slot
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -337,6 +446,13 @@ November 2016
 <div class="post-info project-info" markdown="1">
 
 ### Sony Clie PEG-S300
+
+```plaintext
+CPU: Motorola DragonBall EZ, 16 MHz
+RAM: 8 MB
+Display: 3.2" monochrome LCD, 160 x 160
+Storage: Memory Stick expansion
+```
 
 </div>
 </article>
@@ -348,6 +464,14 @@ November 2016
 
 2024
 
+```plaintext
+CPU: 14th-generation Intel Core i9-14900HX
+RAM: Up to 96 GB DDR5
+Display: 17.3" QHD (2560 x 1440), 240 Hz
+Storage: M.2 NVMe SSD
+GPU: NVIDIA GeForce RTX 40-series
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -358,15 +482,29 @@ November 2016
 
 2017
 
+```plaintext
+CPU: 7th-generation dual-core Intel Core i5 or i7
+RAM: 8 or 16 GB LPDDR3
+Display: 13.3" Retina, 2560 x 1600
+Storage: 128 GB to 1 TB SSD
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
 <div class="project-card-image"><img src="{{ '/museum/hardware/macbook-pro-2012-cc0.jpg' | relative_url }}" alt="MacBook Pro from 2012" loading="lazy"></div>
 <div class="post-info project-info" markdown="1">
 
-### MacBook Pro 21"
+### MacBook Pro (2012)
 
 2012
+
+```plaintext
+CPU: 3rd-generation Intel Core i5 or i7; dual-core 13" or quad-core 15"
+RAM: Up to 16 GB DDR3
+Display: 13.3" 1280 x 800 or 15.4" 1440 x 900; Retina 15" is 2880 x 1800
+Storage: SATA hard drive or SSD
+```
 
 </div>
 </article>
@@ -374,9 +512,16 @@ November 2016
 <div class="project-card-image"><img src="{{ '/museum/hardware/macbook-2009.jpg' | relative_url }}" alt="MacBook Pro 15-inch from 2009" loading="lazy"></div>
 <div class="post-info project-info" markdown="1">
 
-### MacBook
+### MacBook Pro 15"
 
 2009
+
+```plaintext
+CPU: Intel Core 2 Duo, 2.53 to 2.8 GHz
+RAM: Up to 8 GB DDR3
+Display: 15.4" LED-backlit LCD, 1440 x 900
+Storage: 250 to 500 GB SATA hard drive
+```
 
 </div>
 </article>
@@ -384,7 +529,14 @@ November 2016
 <div class="project-card-image"><img src="{{ '/museum/hardware/dell-precision-m65.jpg' | relative_url }}" alt="Dell Precision M65 laptop" loading="lazy"></div>
 <div class="post-info project-info" markdown="1">
 
-### Dell Laptop
+### Dell Precision M65
+
+```plaintext
+CPU: Intel Core Duo or Core 2 Duo
+RAM: Up to 4 GB DDR2
+Display: 15.4" LCD; resolutions from 1280 x 800 to 1920 x 1200
+Storage: SATA hard drive
+```
 
 </div>
 </article>
@@ -394,6 +546,12 @@ November 2016
 
 ### Pentium ]|[
 
+```plaintext
+CPU: Intel Pentium III, 866 MHz
+L2 cache: 256 KB
+Front-side bus: 133 MHz
+```
+
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -401,6 +559,13 @@ November 2016
 <div class="post-info project-info" markdown="1">
 
 ### [VIC-20](https://en.wikipedia.org/wiki/VIC-20)
+
+```plaintext
+CPU: MOS 6502, 1.1 MHz (PAL) or 1.0 MHz (NTSC)
+RAM: 5 KB
+Display: 22 x 23 text; 176 x 184 pixels
+Storage: External cassette drive or floppy drive
+```
 
 </div>
 </article>
@@ -410,7 +575,12 @@ November 2016
 
 ### CP/M-86
 
-Digital Research CP/M-86, Version 1.0, running on an IBM PC.
+```plaintext
+CPU: Intel 8088, 4.77 MHz (original IBM PC)
+RAM: 16 KB to 640 KB
+Display: CGA or MDA adapter and monitor
+Storage: 5.25" floppy disk drives
+```
 
 </div>
 </article>
