@@ -16,6 +16,13 @@ I made my first J2ME (midp1.0) application on a palm pilot in 2002.
 
 My latest JME work involved the LightWeightUserInterfaceToolkit in 2008.
 
+## Certification
+
+<figure>
+  <img src="{{ '/museum/SCMAD.jpg' | relative_url }}" alt="Sun Microsystems Certified Mobile Application Developer certificate" width="300" loading="lazy">
+  <figcaption>Certified Mobile App Dev · Sun Microsystems, 2007</figcaption>
+</figure>
+
 ## Self-Replication (2006)
 
 ![](Zipinzip.JPG)

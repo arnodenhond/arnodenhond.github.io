@@ -1,12 +1,10 @@
 ---
 title: About me
 layout: default
-description: Curriculum vitae for Arno den Hond, an Android developer focused on Kotlin, Jetpack Compose, and polished mobile apps.
+description: Profile, experience, skills, certifications, and achievements of Arno den Hond, an Android developer focused on Kotlin and Jetpack Compose.
 ---
 
-# {{ site.author | escape }}
-
-<p class="cv-headline">{{ site.data.cv.profile.headline | escape }}</p>
+# About me
 
 ## Profile
 
@@ -14,17 +12,24 @@ description: Curriculum vitae for Arno den Hond, an Android developer focused on
 <p>{{ paragraph | escape }}</p>
 {% endfor %}
 
-## Find me online
+## Contact and profiles
 
 <div class="profile-badges">
   {% for link in site.data.links %}
-    {% if link.badge %}
+    {% if link.badge and link.certification != true and link.title != "Google Play" %}
   <a href="{{ link.url | escape }}"{% if link.rel %} rel="{{ link.rel | escape }}"{% endif %}>
     <img src="{{ link.badge | escape }}" alt="{{ link.title | escape }}" loading="lazy">
   </a>
     {% endif %}
   {% endfor %}
 </div>
+
+<ul>
+  {% for contact in site.data.cv.contact.links %}
+  <li><a href="{{ contact.url | relative_url }}">{{ contact.title | escape }}</a></li>
+  {% endfor %}
+</ul>
+<img class="cv-contact-qr" src="{{ site.data.cv.contact.qr_image | relative_url }}" alt="QR code for Arno den Hond's vCard">
 
 ## Skills
 
@@ -86,6 +91,15 @@ description: Curriculum vitae for Arno den Hond, an Android developer focused on
 {% if site.data.cv.certifications.size > 0 %}
 <section class="cv-section">
   <h2>Certifications</h2>
+  <div class="profile-badges certification-badges">
+    {% for link in site.data.links %}
+      {% if link.certification %}
+    <a href="{{ link.url | escape }}"{% if link.rel %} rel="{{ link.rel | escape }}"{% endif %}>
+      <img src="{{ link.badge | escape }}" alt="{{ link.title | escape }}" loading="lazy">
+    </a>
+      {% endif %}
+    {% endfor %}
+  </div>
   <ul>
     {% for certification in site.data.cv.certifications %}
     <li>
@@ -98,24 +112,43 @@ description: Curriculum vitae for Arno den Hond, an Android developer focused on
 </section>
 {% endif %}
 
-## More
+## Achievements
 
-<p><a href="{{ site.data.cv.profile.badges_url | relative_url }}">My badges and achievements</a></p>
+### Early Android adopter
 
-## RSS Feeds
+* Started developing Android on an emulator before the first physical device existed.
+* Got an [Android Developer Phone 1](https://en.wikipedia.org/wiki/Android_Dev_Phone) in January 2009.
+* Started developing for wrist-worn devices on [I'm Watch](https://en.wikipedia.org/wiki/I%27m_Watch).
 
-<ul>
-  {% for feed in site.data.cv.feeds %}
-  <li><a href="{{ feed.url }}">{{ feed.title | escape }}</a></li>
-  {% endfor %}
-</ul>
+### Coding since childhood
 
-## Contact
+* Started coding Basic in 1990, Pascal in 1994, and Java in 1998.
 
+### Media coverage
 
-<ul>
-  {% for contact in site.data.cv.contact.links %}
-  <li><a href="{{ contact.url | relative_url }}">{{ contact.title | escape }}</a></li>
-  {% endfor %}
-</ul>
-<img class="cv-contact-qr" src="{{ site.data.cv.contact.qr_image | relative_url }}" alt="QR code for Arno den Hond's vCard">
+* Quick Settings Bar on [AndroidGuys](https://androidguys.com/reviews/app-reviews/app-review-qsb-add-ons/).
+* Teletext on [AndroidWorld](https://androidworld.nl/nieuws/app-review-teletekst-voortaan-in-je-broekzak-developer-interview) and [Bright.nl](https://www.bright.nl/nieuws/1111593/de-20-beste-android-apps.html).
+* Quick Settings Calculator on [GadgetHacks](https://android.gadgethacks.com/how-to/calculate-quick-math-problems-right-from-android-nougats-quick-settings-0173685/).
+
+### Teaching and community
+
+* Gave Android tutorials at Rotterdam University and The Hague Hacker Space.
+* Provided app reviews and improvement advice.
+* Led the Atos Origin J2ME club.
+* Co-founded the Dutch Android User Group.
+
+### Competitions
+
+* Android Developer Challenge 2: top 50%.
+* I'm Watch Developer Contest: 3rd prize.
+* Planet Android App Challenge: winner.
+
+### Open source contributions
+
+* Developed and open sourced a Graphing View subclass used by dozens of apps.
+* Developed and open sourced various minor apps.
+* Published coding tutorials with code snippets.
+
+### International experience
+
+Worked on projects in Amsterdam, London, Los Angeles, Gibraltar, Seoul, Christchurch (remote), San Francisco, Berlin (remote), and Dubai.

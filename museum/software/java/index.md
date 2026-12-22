@@ -12,6 +12,18 @@ toc: true
 {:toc}
 </nav>
 
+## Certifications
+
+<figure>
+  <img src="{{ '/museum/SCJP.jpg' | relative_url }}" alt="Sun Microsystems Certified Java Programmer certificate" width="300" loading="lazy">
+  <figcaption>Certified Java Programmer · Sun Microsystems, 2005</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/museum/SCD.jpg' | relative_url }}" alt="Sun Microsystems Certified Java Developer certificate" width="300" loading="lazy">
+  <figcaption>Certified Java Developer · Sun Microsystems, 2005</figcaption>
+</figure>
+
 ## CSRtool user documentation (2005)
   
 Sun Certified Java Developer Assignment

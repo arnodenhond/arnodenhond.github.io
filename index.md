@@ -4,7 +4,7 @@ title: Blog
 description: Articles on Android development, AI-assisted coding, hardware, and personal tech projects by Arno den Hond.
 ---
 
-# Arno den Hond
+<h1>Blog <a class="rss-feed-link" href="{{ '/feed.xml' | relative_url }}" aria-label="Subscribe to the blog via RSS"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="19" r="2" fill="currentColor"></circle><path d="M4 11a9 9 0 0 1 9 9M4 5a15 15 0 0 1 15 15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path></svg></a></h1>
 
 Welcome to my blog, where I write about Android development with Kotlin and Jetpack Compose, AI-assisted coding, hardware, and personal tech projects. Browse the [blog](/), explore my [portfolio](/portfolio.html), learn [about me](/about/), or visit the [museum](/museum/).
 

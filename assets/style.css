@@ -168,14 +168,18 @@ body {
 }
 
 /* Post card */
-.post-card {
+.post-card,
+.related-post-card {
   display: flex;
-  gap: var(--gap);
-  margin-bottom: 48px;
   background: var(--card);
+  border: 1px solid rgba(255,255,255,0.03);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  border: 1px solid rgba(255,255,255,0.03);
+}
+
+.post-card {
+  gap: var(--gap);
+  margin-bottom: 48px;
 }
 
 .post-card img {
@@ -210,13 +214,8 @@ body {
 }
 
 .related-post-card {
-  display: flex;
   min-width: 0;
   flex-direction: column;
-  background: var(--card);
-  border: 1px solid rgba(255,255,255,0.03);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
 }
 
 .related-post-image {
@@ -254,6 +253,19 @@ body {
   border: 0;
   border-top: 1px solid rgba(255,255,255,0.12);
   margin: 32px 0;
+}
+
+.rss-feed-link {
+  display: inline-flex;
+  color: #f26522;
+  margin-left: 0.25em;
+  vertical-align: middle;
+}
+
+.rss-feed-link svg {
+  display: block;
+  width: 1.2em;
+  height: 1.2em;
 }
 
 .post-activity {
@@ -326,6 +338,11 @@ body {
   object-fit: cover;
   background: #0a0f12;
   border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.museum-software-card .project-card-image img {
+  object-fit: contain;
+  background: #fff;
 }
 
 .project-info {
@@ -418,11 +435,6 @@ body {
 
 .video-container iframe:focus-visible {
   outline-offset: -4px;
-}
-
-.cv-headline {
-  color: var(--muted);
-  font-size: 1.2rem;
 }
 
 .profile-badges {
