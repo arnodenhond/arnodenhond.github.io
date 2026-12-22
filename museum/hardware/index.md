@@ -70,8 +70,6 @@ Screen: 6" FHD+ OLED
 Storage: 128 GB UFS 2.1
 ```
 
-<p class="small">Photo by ShadowRobotnikULF via <a href="https://commons.wikimedia.org/wiki/File:Google_Pixel_5_front.jpg">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
-
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -86,8 +84,6 @@ RAM: 2 GB
 Screen: 41mm AMOLED
 Storage: 32 GB
 ```
-
-<p class="small">Photo by KKPCW (Kyu3) via <a href="https://commons.wikimedia.org/wiki/File:Google_Pixel_Watch_-_2.jpg">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
 
 </div>
 </article>
@@ -106,8 +102,6 @@ Storage: 64 GB Micro SD card. 2x2 GB USB drives (RAID)
 Sensors: Webcam, DHT22 (Temperature & Humidity), Microphone
 ```
 
-<p class="small">Photo by SimonWaldherr via <a href="https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5.jpg">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
-
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -124,8 +118,6 @@ RAM: 32 KB Flash, 2 KB SRAM, 1 KB EEPROM
 Modules: RTC DS1307, Mod4 Max7219 8x32LED
 ```
 
-<p class="small">Photo by MakeMagazinDE via <a href="https://commons.wikimedia.org/wiki/File:Arduino_nano.jpg">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
-
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -135,8 +127,6 @@ Modules: RTC DS1307, Mod4 Max7219 8x32LED
 ## Bose QuietComfort 35 II
 
 [Bose QuietComfort 35 II](https://global.bose.com/content/consumer_electronics/b2c_catalog/worldwide/websites/en_ae/product/qc35_ii.html)
-
-<p class="small">Photo by Carsonjp21 via <a href="https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_35_II_Wireless_Headphones.jpg">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
 
 </div>
 </article>
@@ -358,8 +348,6 @@ November 2016
 
 2024
 
-<p class="small">Image by System76 via <a href="https://commons.wikimedia.org/wiki/File:System76_product_serw14.webp">Wikimedia Commons</a>, licensed <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</p>
-
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -369,8 +357,6 @@ November 2016
 ### MacBook Pro 13"
 
 2017
-
-<p class="small">Photo by Laptopsarena via <a href="https://commons.wikimedia.org/wiki/File:Laptops_Arena_-_MacBook_Pro_2017.jpg">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
 
 </div>
 </article>
@@ -392,8 +378,6 @@ November 2016
 
 2009
 
-<p class="small">Photo by Stéphane Gallay via <a href="https://commons.wikimedia.org/wiki/File:MacBook_Pro_15%22_2009_(3962349024).jpg">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</p>
-
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -402,8 +386,6 @@ November 2016
 
 ### Dell Laptop
 
-<p class="small">Photo by Bonnie McDonough via <a href="https://commons.wikimedia.org/wiki/File:Dell_Precision_M65_Laptop.jpg">Wikimedia Commons</a> (CC0).</p>
-
 </div>
 </article>
 <article class="post-card project-card museum-device-card" markdown="1">
@@ -411,8 +393,6 @@ November 2016
 <div class="post-info project-info" markdown="1">
 
 ### Pentium ]|[
-
-<p class="small">Photo by Mister rf via <a href="https://commons.wikimedia.org/wiki/File:Pentium_III_SL4CB.jpg">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
 
 </div>
 </article>
