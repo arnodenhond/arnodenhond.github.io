@@ -22,10 +22,8 @@
     <a href="{{ item.url }}"{% if is_active %} aria-current="page"{% endif %}>{{ item.title }}</a>
     {% endfor %}
 
-    {% if site.data.features.raspi %}
     <a href="https://raspi.arnodenhond.com" target="_blank" rel="noopener noreferrer">
       Raspberry Pi <span class="new-tab-icon" aria-hidden="true">↗</span><span class="visually-hidden">(opens in a new tab)</span>
     </a>
-    {% endif %}
   </div>
 </nav>

@@ -340,6 +340,17 @@ body {
   border-radius: var(--radius) var(--radius) 0 0;
 }
 
+.museum-device-card .project-card-image img {
+  object-fit: contain;
+}
+
+.museum-device-card pre {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
 .museum-software-card .project-card-image img {
   object-fit: contain;
   background: #fff;
