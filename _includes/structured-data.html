@@ -8,6 +8,7 @@
       "@type": "Person",
       "@id": "{{ '/' | absolute_url }}#person",
       "name": {{ site.author.name | jsonify }},
+      "alternateName": {{ site.author.alternate_name | jsonify }},
       "url": {{ '/about/' | absolute_url | jsonify }},
       "email": {{ site.email | prepend: 'mailto:' | jsonify }},
       "jobTitle": {{ site.data.cv.profile.headline | jsonify }},

@@ -4,6 +4,7 @@ description: >-
   Articles on development, AI-assisted coding, hardware, and personal tech projects.
 author:
   name: Arno den Hond
+  alternate_name: arnodenhond
   url: https://arnodenhond.com/about/
 logo: /assets/site-logo.jpg
 locale: en_US
