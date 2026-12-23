@@ -208,6 +208,17 @@ Execute commands on the command prompt from your notification panel.
 
 ---
 
+## QSCalc
+
+Tap the QS Calc tile in Android 7.0’s Quick Settings and enter a calculation in the notification.
+Tap the result to copy it to the clipboard without leaving your current app.
+
+[How to use QSCalc on Android Nougat (Gadget Hacks)](https://android.gadgethacks.com/how-to/calculate-quick-math-problems-right-from-android-nougats-quick-settings-0173685/)
+
+[Source](https://github.com/arnodenhond/QSCalc)
+
+---
+
 ## SendText
 
 Send Text sends text to any app that can send text. Type first, select an app later!
