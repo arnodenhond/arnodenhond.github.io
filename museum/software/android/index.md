@@ -215,6 +215,8 @@ Tap the result to copy it to the clipboard without leaving your current app.
 
 [How to use QSCalc on Android Nougat (Gadget Hacks)](https://android.gadgethacks.com/how-to/calculate-quick-math-problems-right-from-android-nougats-quick-settings-0173685/)
 
+[How to add a calculator to Quick Settings on Android Nougat (Beebom)](https://beebom.com/how-to-add-calculator-in-quick-settings-on-android-nougat/)
+
 [Source](https://github.com/arnodenhond/QSCalc)
 
 ---
