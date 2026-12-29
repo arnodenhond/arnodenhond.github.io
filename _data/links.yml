@@ -10,6 +10,9 @@
   url: https://androiddev.social/@arnodenhond
   rel: me
   badge: https://img.shields.io/badge/Mastodon-6364FF?logo=mastodon&logoColor=white
+- title: Bluesky
+  url: https://bsky.app/profile/arnodenhond.bsky.social
+  badge: https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=white
 - title: YouTube
   url: https://www.youtube.com/@arnodenhond
 - title: Medium
