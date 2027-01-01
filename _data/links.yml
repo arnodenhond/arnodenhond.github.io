@@ -31,8 +31,6 @@
   url: https://open.spotify.com/user/arnodenhond
 - title: Patreon
   url: https://www.patreon.com/arnodenhond
-- title: Discord
-  url: https://discord.com/users/arnodenhond
 - title: ChatGPT
   url: https://chatgpt.com/u/arnodenhond
 - title: Gravatar
@@ -84,20 +82,12 @@
   url: https://www.coursera.org/user/68fe7bf1e8fcefc6d55949e5ada6c275
   badge: https://img.shields.io/badge/Coursera-0056D2?logo=coursera&logoColor=white
   certification: true
-- title: Udemy
-  url: https://www.udemy.com/user/arno-den-hond/
 - title: Udacity
   url: https://community.udacity.com/u/fdaa43c9
 - title: Codecademy
   url: https://www.codecademy.com/profiles/arnodenhond
-- title: Khan Academy
-  url: https://www.khanacademy.org/profile/arnodenhond
-- title: EdX
-  url: https://profile.edx.org/u/arnodenhond
 - title: FreeCodeCamp
   url: http://freecodecamp.org/arnodenhond
-- title: Duolingo
-  url: https://www.duolingo.com/profile/arnodenhond
 
 # Apps and publishing
 - title: Google Play
@@ -124,6 +114,4 @@
   url: https://www.imdb.com/user/p.yreqzkfivfvd2ijk6mcfhbqbly/
 - title: Chess
   url: https://www.chess.com/member/arnodenhond
-- title: Strava
-  url: https://www.strava.com/athletes/arnodenhond
   
