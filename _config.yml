@@ -58,3 +58,7 @@ defaults:
       type: projects
     values:
       layout: project
+
+include:
+  - .well-known
+  
